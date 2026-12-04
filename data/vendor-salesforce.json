@@ -10,7 +10,7 @@
     "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/Free-Marketing-Leads-SMB.jpg",
     "tags": [],
     "industries": [],
-    "relevance_score": 46
+    "relevance_score": 37
   },
   {
     "id": "e9734625cad3",
@@ -29,6 +29,35 @@
     "relevance_score": 26
   },
   {
+    "id": "d1a577e56d4e",
+    "title": "Inside the Interview: Top 4 Tips for Navigating the Salesforce Account Executive Hiring Process",
+    "url": "https://www.salesforce.com/blog/salesforce-account-executive-interview-tips/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-03T20:02:47+00:00",
+    "summary": "Think about the difference between a standard discovery call and a strategic enterprise pitch. When the stakes are high and the room is competitive, relying on instinct alone isn’t enough — you win…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/1500x844-EE-CGC-2025-Dublin-Leon-Weisheit-Sarah-Osuji03-EDITED.png?w=4000",
+    "tags": [],
+    "industries": [],
+    "relevance_score": 15
+  },
+  {
+    "id": "4338be7ac307",
+    "title": "Salesforce shares drop 10% after Q4 forecast falls short of Wall Street - Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOHlKTzRsR1ZjcVotTEU0YlhpTHhRQXZkLU1ZVUVTeUNDdy15X1dfUUdkU0FwWXE3Vy15b1pUUDlDNVhSM2RtRGxUaGhSMDZMdG9RZ3JlSGlsN2RBc1laaUZMZWFWTXpjRVlUSUVsTDg0b2dPU2VSNEY4ZFZQZ3JpSE41aUxkcTI2ZWxVTmY4RktvcGljTVFtVndFRllsa1E?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-04T01:49:04+00:00",
+    "summary": "Salesforce shares drop 10% after Q4 forecast falls short of Wall Street Startup Fortune",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "tech",
+      "financial"
+    ],
+    "relevance_score": 15
+  },
+  {
     "id": "86e36848041f",
     "title": "Guarding the Agentic Conversation: How A2X Guard Secures Agent-to-Agent Commerce",
     "url": "https://www.salesforce.com/blog/a2x-guard/",
@@ -43,20 +72,7 @@
       "industrial",
       "financial"
     ],
-    "relevance_score": 16
-  },
-  {
-    "id": "3b7b56e46eac",
-    "title": "Key facts: Salesforce Q3 beat; outlook, RPO miss; AI deals - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDUxM1d3NFdnaFpzb3FKcXRjLWljNnY1UVBFQ0RvcUkyMEVVbFJrbjdOUzlaeHJVRVU2Z1hkc1Y3RFZrVUhGay1CLWNzeWxVbjdUOEZjUGNpcVVuLXR1QkZPQTUxdjg1X1RjMzM0TjVaZzNTTzgxQi1semtLQjFNcVoyeVBocEdVa3ZocFMxM1dqZThQREg3c0haNGJWelhOaGlRV3R3MVRZa1RINjdONmoycUl3WHc?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-03T08:00:00+00:00",
-    "summary": "Key facts: Salesforce Q3 beat; outlook, RPO miss; AI deals TradingView",
-    "image_url": null,
-    "tags": [],
-    "industries": [],
-    "relevance_score": 15
+    "relevance_score": 13
   },
   {
     "id": "a6ea9b061ef4",
@@ -71,7 +87,7 @@
     "industries": [
       "tech"
     ],
-    "relevance_score": 14
+    "relevance_score": 12
   },
   {
     "id": "1a67d7be098a",
@@ -86,7 +102,7 @@
     "industries": [
       "financial"
     ],
-    "relevance_score": 14
+    "relevance_score": 12
   },
   {
     "id": "519b0da301ae",
@@ -101,165 +117,45 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 14
+    "relevance_score": 12
   },
   {
-    "id": "a558615afa48",
-    "title": "Why Customers Choose Salesforce MCP",
-    "url": "https://www.salesforce.com/blog/salesforce-mcp/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-03T14:00:00+00:00",
-    "summary": "The answer was always in your org. Salesforce MCP gets an agent there in seconds.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_2187333749.jpeg",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 14
-  },
-  {
-    "id": "20e027a80499",
-    "title": "Salesforce, Microsoft, and Sprinklr Battle for CX Orchestration - CX Today",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPalZWc2U3UXBUZUI4MHRKOGZEOHp0ak9rNkdEdHZMLXRHdHM5bEx0SWcyMTBtRDZ5V1VEUWhrekNCV3phU1QwNkg3RW5UMEk2OEkwMUppbjNydDJWNHR0RTlIM2p6aVZzbDNPcXU4RndXTXp3WmF6aW1MUXZiN0kwS25XU2lPNGx3?oc=5",
+    "id": "c73b67b1f206",
+    "title": "Zocks Launches MCP Server on Salesforce AgentExchange to Power AI Agents with Client Intelligence - FF News",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IRllPMkdaLVh0bFJWbVhDUzZPaF9ZSG1zYmg2dUtVcjN2VHpqbkN5eFMxNzZSaXU3bk9pc3ljV0ZicGtNV0tnUmFyZmNpd1k?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-03T15:57:50+00:00",
-    "summary": "Salesforce, Microsoft, and Sprinklr Battle for CX Orchestration CX Today",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech"
-    ],
-    "relevance_score": 14
-  },
-  {
-    "id": "d85da8b38ae1",
-    "title": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth - Analytics India Magazine",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3BpWFo0X3hyeFJoQl9IeHYxZ0VVT3VlQmJIY3RnU2tKWWJ4TWdXZnJoYjdpMWdvSUYyNUJ0Q3pXaDV3UU5obWRuNmpGVFNFYzZPM1NiczJfSmtVVzZGZDdlV1pWUEdOUnUydk80cjRac2lnYUpZUm1ZODZFanNnMmNnWlRpUGRDcXo3bVJQTUMzRXVQdVNKU19aTTNXdDAybmpYRHVvNkdYU05C?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-03T05:16:54+00:00",
-    "summary": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth Analytics India Magazine",
+    "published": "2026-12-03T21:08:46+00:00",
+    "summary": "Zocks Launches MCP Server on Salesforce AgentExchange to Power AI Agents with Client Intelligence FF News",
     "image_url": null,
     "tags": [],
     "industries": [
       "industrial"
     ],
-    "relevance_score": 13
+    "relevance_score": 12
   },
   {
-    "id": "01b41d3870f0",
-    "title": "The Trailblazer Community, reimagined together, now live in Slack",
-    "url": "https://www.salesforce.com/blog/the-trailblazer-community-reimagined-together-now-live-in-slack/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-03T11:55:00+00:00",
-    "summary": "Faster answers, meaningful connections, and smarter discovery; the Trailblazer Community in Slack is now open to every Trailblazer.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Blog-hero_1500-×-844.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "ece719496d04",
+    "id": "19cfcad2095f",
     "title": "Ford Shifts to Headless Operations with Agentforce - Salesforce",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNODhvd1JjbEI4elhTQk1JMDkwY21Rc1NoYTJCdEprV3h6MFBZUDFySG1NMkZmWjVMMU5lUk8xM00wR3pLekZZMjczV3hMUGdEQ0ZlUkxnY1JVYWlNWlY0SWVRbk1mb2ZqZDNLcmY1ck95R0xWWUMxR0JlTWozVE4xalhqMnBURFNQNnp3d3BVVFJGZzBXcXc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOXp1ZWk1SXBRZUk5amc3Y1R0d000RHdiSlZYanNIUEtCM0JpaEphS2tvUUd3Z09CcHFVWXBiX0k1d0F6OXZtVmdhcGVEZXcyREJZTmpJM3NoanNLTXlIMmJCY2RrejctX0JOaWljc1d5eVpBcU45WjdoSmd6R2tvOFJldVJHSFdTLXRWdW9QZnVCZw?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-03T17:00:52+00:00",
+    "published": "2026-12-04T04:02:05+00:00",
     "summary": "Ford Shifts to Headless Operations with Agentforce Salesforce",
     "image_url": null,
     "tags": [],
     "industries": [
       "industrial"
     ],
-    "relevance_score": 13
-  },
-  {
-    "id": "adbe140d9fc0",
-    "title": "Salesforce built its AI strategy from Einstein and Agentforce to ChatGPTforce - qz.com",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBN0p6c3E5cmh4Xy10WW9MeTVjMmM1VkFXSFVOWUVLN2tJTF82X2VIazBLMGYzOGdsLWw0YTNOXzNqUEFKVTZUemZDWjN4N251VmdCckt6YURpYmhZeHJzTFpTRFRMLTlUQVVMTUFOZjVvX1JmUzVr?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-03T17:12:33+00:00",
-    "summary": "Salesforce built its AI strategy from Einstein and Agentforce to ChatGPTforce qz.com",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "6b3f4aa5312d",
-    "title": "Earnings Preview | Salesforce Q3 Results Imminent: Can Agentforce Dispel the 'SaaS Doom' Narrative? Options Market Bets on Sharp Post-Earnings Stock Volatility - Moomoo",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlBtakFfWmZ3MGY3Q3JMMFpWVG01Z1Y5WEdrRTZhNnpLWXVVM29iNXhrOE1SU1oycjJsTEFkWEpTb1dXT1NwQnVGRWpaVlBrTDBaLV91R0hOQWc3QUZLdzZSck42T2JKN2RzZXZfR0I3M05XWHZMbVUtaHJzWmpsVTROYTg2ZWNDU2hSZjk4Y1RQYjQySVE3U0tKN2dLYnBKNUFJVTlaS3J0MTZ6a3pCMXRFbWlMU3BL?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-02T01:36:21+00:00",
-    "summary": "Earnings Preview | Salesforce Q3 Results Imminent: Can Agentforce Dispel the 'SaaS Doom' Narrative? Options Market Bets on Sharp Post-Earnings Stock Volatility Moomoo",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech",
-      "industrial"
-    ],
     "relevance_score": 12
   },
   {
-    "id": "a87a4ada9ffa",
-    "title": "Salesforce Raises Revenue Outlook, Reports Higher AI Use - The Defiant",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUJpWVZ4b25RdWcyQVBzRGlabERhU2p6UFBfT3N1WUVjYlhYbnEteVZQR19hZGktWWdIeTlyNko2Q3ZBeFNxT1pfaWZmQkJVaUxDMlNLVC1kREhCVlV3WGR4LTFMZGcwZDRaUUthYjUzQUIyZkNyZWtJMGY1S01IdlJ2Z3QtWWVnMzREU3JtdS1ybTg?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-02T21:23:18+00:00",
-    "summary": "Salesforce Raises Revenue Outlook, Reports Higher AI Use The Defiant",
-    "image_url": null,
-    "tags": [],
-    "industries": [],
-    "relevance_score": 12
-  },
-  {
-    "id": "144672c9ae80",
-    "title": "Code Is Cheap. Context Is Priceless.",
-    "url": "https://www.salesforce.com/blog/code-is-cheap-context-is-priceless/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-02T22:55:25+00:00",
-    "summary": "I’ve spent more than two decades building technology at the intersection of major industry shifts. I started at Intel working on the foundation of cloud scale compute infrastructure, At Microsoft, I was part…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_238b42.jpeg",
-    "tags": [],
-    "industries": [
-      "tech"
-    ],
-    "relevance_score": 12
-  },
-  {
-    "id": "2ca8ed7d1cbb",
-    "title": "How the Headless Toolkit and AgentExchange Continue to Deliver Trusted Actions Everywhere",
-    "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-03T03:03:02+00:00",
-    "summary": "Imagine what your AI agents could accomplish if they didn’t hit a wall every time work crossed into another application. Today, too much complex work still stalls in the friction of context switching;…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/astro-trotting-stars.png",
-    "tags": [],
-    "industries": [
-      "tech",
-      "industrial"
-    ],
-    "relevance_score": 12
-  },
-  {
-    "id": "b499b67485ef",
+    "id": "3d103e185431",
     "title": "Astara Sells Cars at Scale with Agentforce - Salesforce",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWZXTWFSMzJvUlVpeVZsUkEzR1p6WG9ySDhWMC13a2lseDN5bEhJYkNNODFZNjIwVUNJUC01N195c01pTW5WVHl4TEZhaERjbnh2Mk5YcW1wZ1pwTnhMejRKa2JXbXQxOGtPLTZDZGo5WGdjdmdxZ0VUODBkb1RWcjI5M2FPbERpY0ZOcGR0MVZqeGs5NUFNeVpR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUVQOGtuZmxMWVlfd2lGMHBBUEJLeGM2eFhlSjRQU1RKekttTE13WFFVSDluQU03T3p5S0t1dUF6bnRNaUlCZDBPbFZMd2gxdkhtdEJabnB1cFlmNDF1aHNrQ0lNSDg3VFNVdlZVMzBiMC1rRFRvbG55T3J6cTdxLUZEbDUwYkRVU19Qb1JCS0JOQUtoU3NIREFB?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-03T15:04:35+00:00",
+    "published": "2026-12-04T07:04:41+00:00",
     "summary": "Astara Sells Cars at Scale with Agentforce Salesforce",
     "image_url": null,
     "tags": [],
@@ -285,16 +181,17 @@
     "relevance_score": 11
   },
   {
-    "id": "34378d633da0",
-    "title": "Salesforce Stocks Rise as Agentforce Faces December 2 Earnings Test - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXNVeDZ5cmtZVS01QUxLUklDSkRlUWdVaUpOblNHaDF0OTNDYzF2Mi1tUXBXN2tKYjQ2QmUxZjU0S0lRejg5SmxKNjd0OGNxVGxiV19BUTR3amFKU010RW95dDlramFNWHpmWEFXbDJjRVpNLU1xREdKMnJRWkcwNTNhTllXTjBzY1ZWdEtGOXBzRnNIeEZ1MXhOQm1kRUwzYlNybmtmNHhPdmlGWU5ZUVZHaHd2TDNRdlI1LW1uMnZwb0FBNnc?oc=5",
+    "id": "6b3f4aa5312d",
+    "title": "Earnings Preview | Salesforce Q3 Results Imminent: Can Agentforce Dispel the 'SaaS Doom' Narrative? Options Market Bets on Sharp Post-Earnings Stock Volatility - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlBtakFfWmZ3MGY3Q3JMMFpWVG01Z1Y5WEdrRTZhNnpLWXVVM29iNXhrOE1SU1oycjJsTEFkWEpTb1dXT1NwQnVGRWpaVlBrTDBaLV91R0hOQWc3QUZLdzZSck42T2JKN2RzZXZfR0I3M05XWHZMbVUtaHJzWmpsVTROYTg2ZWNDU2hSZjk4Y1RQYjQySVE3U0tKN2dLYnBKNUFJVTlaS3J0MTZ6a3pCMXRFbWlMU3BL?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-01T18:49:09+00:00",
-    "summary": "Salesforce Stocks Rise as Agentforce Faces December 2 Earnings Test TradingView",
+    "published": "2026-12-02T01:36:21+00:00",
+    "summary": "Earnings Preview | Salesforce Q3 Results Imminent: Can Agentforce Dispel the 'SaaS Doom' Narrative? Options Market Bets on Sharp Post-Earnings Stock Volatility Moomoo",
     "image_url": null,
     "tags": [],
     "industries": [
+      "tech",
       "industrial"
     ],
     "relevance_score": 11
@@ -316,21 +213,6 @@
     "relevance_score": 11
   },
   {
-    "id": "8e5dca1fa39b",
-    "title": "10 Ecommerce Holiday Shopping Strategies For Mom and Pop Shops",
-    "url": "https://www.salesforce.com/blog/small-business/ecommerce-holiday-shopping-strategies/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-02T14:00:00+00:00",
-    "summary": "For the independent shop owners, and the online growing stores — these ecommerce tips are for you.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_cdf2e6.png",
-    "tags": [],
-    "industries": [
-      "retail"
-    ],
-    "relevance_score": 11
-  },
-  {
     "id": "3a77f43b1d9e",
     "title": "Hiding in Plain Text: How Data 360 Protects Sensitive Information",
     "url": "https://www.salesforce.com/blog/unstructured-data-masking/",
@@ -346,6 +228,109 @@
     "relevance_score": 11
   },
   {
+    "id": "01b41d3870f0",
+    "title": "The Trailblazer Community, reimagined together, now live in Slack",
+    "url": "https://www.salesforce.com/blog/the-trailblazer-community-reimagined-together-now-live-in-slack/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-03T11:55:00+00:00",
+    "summary": "Faster answers, meaningful connections, and smarter discovery; the Trailblazer Community in Slack is now open to every Trailblazer.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Blog-hero_1500-×-844.png",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 11
+  },
+  {
+    "id": "a558615afa48",
+    "title": "Why Customers Choose Salesforce MCP",
+    "url": "https://www.salesforce.com/blog/salesforce-mcp/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-03T14:00:00+00:00",
+    "summary": "The answer was always in your org. Salesforce MCP gets an agent there in seconds.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_2187333749.jpeg",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 11
+  },
+  {
+    "id": "34378d633da0",
+    "title": "Salesforce Stocks Rise as Agentforce Faces December 2 Earnings Test - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXNVeDZ5cmtZVS01QUxLUklDSkRlUWdVaUpOblNHaDF0OTNDYzF2Mi1tUXBXN2tKYjQ2QmUxZjU0S0lRejg5SmxKNjd0OGNxVGxiV19BUTR3amFKU010RW95dDlramFNWHpmWEFXbDJjRVpNLU1xREdKMnJRWkcwNTNhTllXTjBzY1ZWdEtGOXBzRnNIeEZ1MXhOQm1kRUwzYlNybmtmNHhPdmlGWU5ZUVZHaHd2TDNRdlI1LW1uMnZwb0FBNnc?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-01T18:49:09+00:00",
+    "summary": "Salesforce Stocks Rise as Agentforce Faces December 2 Earnings Test TradingView",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "144672c9ae80",
+    "title": "Code Is Cheap. Context Is Priceless.",
+    "url": "https://www.salesforce.com/blog/code-is-cheap-context-is-priceless/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-02T22:55:25+00:00",
+    "summary": "I’ve spent more than two decades building technology at the intersection of major industry shifts. I started at Intel working on the foundation of cloud scale compute infrastructure, At Microsoft, I was part…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_238b42.jpeg",
+    "tags": [],
+    "industries": [
+      "tech"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "d85da8b38ae1",
+    "title": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth - Analytics India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3BpWFo0X3hyeFJoQl9IeHYxZ0VVT3VlQmJIY3RnU2tKWWJ4TWdXZnJoYjdpMWdvSUYyNUJ0Q3pXaDV3UU5obWRuNmpGVFNFYzZPM1NiczJfSmtVVzZGZDdlV1pWUEdOUnUydk80cjRac2lnYUpZUm1ZODZFanNnMmNnWlRpUGRDcXo3bVJQTUMzRXVQdVNKU19aTTNXdDAybmpYRHVvNkdYU05C?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-03T05:16:54+00:00",
+    "summary": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth Analytics India Magazine",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "a87a4ada9ffa",
+    "title": "Salesforce Raises Revenue Outlook, Reports Higher AI Use - The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUJpWVZ4b25RdWcyQVBzRGlabERhU2p6UFBfT3N1WUVjYlhYbnEteVZQR19hZGktWWdIeTlyNko2Q3ZBeFNxT1pfaWZmQkJVaUxDMlNLVC1kREhCVlV3WGR4LTFMZGcwZDRaUUthYjUzQUIyZkNyZWtJMGY1S01IdlJ2Z3QtWWVnMzREU3JtdS1ybTg?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-03T07:23:22+00:00",
+    "summary": "Salesforce Raises Revenue Outlook, Reports Higher AI Use The Defiant",
+    "image_url": null,
+    "tags": [],
+    "industries": [],
+    "relevance_score": 10
+  },
+  {
+    "id": "adbe140d9fc0",
+    "title": "Salesforce built its AI strategy from Einstein and Agentforce to ChatGPTforce - qz.com",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBN0p6c3E5cmh4Xy10WW9MeTVjMmM1VkFXSFVOWUVLN2tJTF82X2VIazBLMGYzOGdsLWw0YTNOXzNqUEFKVTZUemZDWjN4N251VmdCckt6YURpYmhZeHJzTFpTRFRMLTlUQVVMTUFOZjVvX1JmUzVr?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-03T17:12:33+00:00",
+    "summary": "Salesforce built its AI strategy from Einstein and Agentforce to ChatGPTforce qz.com",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 10
+  },
+  {
     "id": "c9ee79526957",
     "title": "How Agents Will Work with Salesforce, and What It Will Cost",
     "url": "https://www.salesforce.com/blog/agents-work-with-sf-cost/",
@@ -358,20 +343,23 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 11
+    "relevance_score": 9
   },
   {
-    "id": "5e4382b575c8",
-    "title": "Salesforce Calls In Reinforcements - The Daily Upside",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUNwb201ZlBua09MUzU5eGQ2WHRWaEJicWFwRGdnQXphN2IwR2dqbFlrejBQNFI5TE1lYlYtb1lGWWFqd0lmaW0zb0RRWU5YVkdYNGM5eGFfN0dyX25BUmk3djVZY21RU295UUZoNHJ0X0I5QVBOVnJ2MkNTcXdoMlg2QQ?oc=5",
-    "source": "Salesforce AI",
+    "id": "2ca8ed7d1cbb",
+    "title": "How the Headless Toolkit and AgentExchange Continue to Deliver Trusted Actions Everywhere",
+    "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/",
+    "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-03T05:06:12+00:00",
-    "summary": "Salesforce Calls In Reinforcements The Daily Upside",
-    "image_url": null,
+    "published": "2026-12-03T03:03:02+00:00",
+    "summary": "Imagine what your AI agents could accomplish if they didn’t hit a wall every time work crossed into another application. Today, too much complex work still stalls in the friction of context switching;…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/astro-trotting-stars.png",
     "tags": [],
-    "industries": [],
-    "relevance_score": 10
+    "industries": [
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 9
   },
   {
     "id": "bca6f861d1a8",
@@ -387,18 +375,16 @@
     "relevance_score": 8
   },
   {
-    "id": "e18970212eda",
-    "title": "Free Agentforce Coworker Puts Pressure on HubSpot and Zoho - The Futurum Group",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQzM1eWlFZ202VU10ZndzUzRSSEswZ0pLYnY2NUZKbEZzTml4dEpFUWZVMG15VDRiRUYxODZ3MGVXUlgtUmExTHpZdmZ4b2tEMTdDZFlBSUVpc1I0QlU3R05COWZBb1A0OU1UdzU0M0tydVg2TGtMTWliYU0tT0pTb18tbXN2ZS1vVUh5dmZ0M2hFWU1hQV9JYw?oc=5",
+    "id": "5e4382b575c8",
+    "title": "Salesforce Calls In Reinforcements - The Daily Upside",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUNwb201ZlBua09MUzU5eGQ2WHRWaEJicWFwRGdnQXphN2IwR2dqbFlrejBQNFI5TE1lYlYtb1lGWWFqd0lmaW0zb0RRWU5YVkdYNGM5eGFfN0dyX25BUmk3djVZY21RU295UUZoNHJ0X0I5QVBOVnJ2MkNTcXdoMlg2QQ?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-01T15:28:11+00:00",
-    "summary": "Free Agentforce Coworker Puts Pressure on HubSpot and Zoho The Futurum Group",
+    "published": "2026-12-03T05:01:00+00:00",
+    "summary": "Salesforce Calls In Reinforcements The Daily Upside",
     "image_url": null,
     "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 6
+    "industries": [],
+    "relevance_score": 8
   }
 ]
