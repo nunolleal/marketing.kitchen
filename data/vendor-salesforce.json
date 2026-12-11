@@ -12,7 +12,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 42
+    "relevance_score": 33
   },
   {
     "id": "6e989d90cf5d",
@@ -22,12 +22,12 @@
     "source_category": "salesforce",
     "published": "2026-12-09T20:33:15+00:00",
     "summary": "Being the best gets you considered. Being the easiest gets you chosen. That’s why marketing matters more in the AI era, not less.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blog-hero-v4.png",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_rounded.png",
     "tags": [],
     "industries": [
       "industrial"
     ],
-    "relevance_score": 33
+    "relevance_score": 29
   },
   {
     "id": "269ab99eb06b",
@@ -42,7 +42,7 @@
     "industries": [
       "tech"
     ],
-    "relevance_score": 15
+    "relevance_score": 13
   },
   {
     "id": "27059fcb766f",
@@ -52,13 +52,72 @@
     "source_category": "salesforce",
     "published": "2026-12-10T18:53:05+00:00",
     "summary": "A library of ready-to-use skills that helps AI coding agents navigate complex Revenue Cloud setup, configuration, and testing.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Rev-Cloud-Skills-Library.jpg",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/revenue-cloud-skills-library.png",
     "tags": [],
     "industries": [
       "tech",
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 13
+  },
+  {
+    "id": "6cf2064948ea",
+    "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+    "url": "https://www.salesforce.com/blog/darl/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-10T19:13:30+00:00",
+    "summary": "Every enterprise relies on forecasts to make costly operational commitments before demand arrives. Contact centers schedule support agents ahead of incoming call volume. Cloud teams reserve computing capacity before traffic spikes. Energy operators…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AIRIEs-Optimal-Capacity-Decision.png",
+    "tags": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 12
+  },
+  {
+    "id": "36988b1f364e",
+    "title": "Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further? - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHhUT3lCa213RFdSbFZ0VXpUZ2RGNTcyd2k4c2dBMTA3RWdBNEVDcklZLUotdWFpT1N3MU9wTjhoX29xVUxMYU04X1hlb2ZJekZrOWwzZm1WcjRxcHlzYkExRmoyQXRLQThDdWNic2Zmdkd0ZWpYRXNSUVJFei1IQjVUaWNFYTVMZlVqOWlpR3JsRFRjd0FtWXRnalo?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-08T13:57:00+00:00",
+    "summary": "Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further? Yahoo Finance",
+    "image_url": null,
+    "tags": [],
+    "industries": [],
+    "relevance_score": 11
+  },
+  {
+    "id": "88065e7cea2f",
+    "title": "9 Ways to Deploy Agentforce Voice Changes Without Skipping a Beat",
+    "url": "https://www.salesforce.com/blog/live-voice-agent-deploy-tips/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-09T19:54:59+00:00",
+    "summary": "Updating a live voice agent doesn’t have to mean dropping active calls. These nine steps cover everything you need to know.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Create-Image-13609436.png",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 11
+  },
+  {
+    "id": "116eadce3b39",
+    "title": "Making Dreamforce Partners Count With These Innovative Companies",
+    "url": "https://www.salesforce.com/blog/small-business/dreamforce-partnerships-for-small-business/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-10T14:00:00+00:00",
+    "summary": "These Dreamforce partners share how they help small businesses get Salesforce working faster.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_eae547.png",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 11
   },
   {
     "id": "3d28355c5455",
@@ -74,82 +133,19 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 14
+    "relevance_score": 11
   },
   {
-    "id": "88065e7cea2f",
-    "title": "9 Ways to Deploy Agentforce Voice Changes Without Skipping a Beat",
-    "url": "https://www.salesforce.com/blog/live-voice-agent-deploy-tips/",
+    "id": "ff5b102aeaac",
+    "title": "How to Audit Analytics Data Pipelines and Defend Their Numbers",
+    "url": "https://www.salesforce.com/blog/how-to-audit-analytics-data-pipelines-and-defend-their-numbers/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-09T19:54:59+00:00",
-    "summary": "Updating a live voice agent doesn’t have to mean dropping active calls. These nine steps cover everything you need to know.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Create-Image-13609436.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "116eadce3b39",
-    "title": "Making Dreamforce Partners Count With These Innovative Companies",
-    "url": "https://www.salesforce.com/blog/small-business/dreamforce-partnerships-for-small-business/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-10T14:00:00+00:00",
-    "summary": "These Dreamforce partners share how they help small businesses get Salesforce working faster.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_eae547.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "8069b39b3157",
-    "title": "20 Years of the Trailblazer Community: the Grassroots Era (Part 1)",
-    "url": "https://www.salesforce.com/blog/trailblazer-community-20-years-grassroots-era-part-1/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-09T18:28:48+00:00",
-    "summary": "From regional Dreamin' conferences to local coffee shop meetups, Salesforce practitioners built a global peer-to-peer learning movement between 2011 and 2015.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/10/Trailblazer-20thAnniversary-Logo-Stacked-DarkVersion-CMYK-1.jpg",
+    "published": "2026-12-10T21:13:39+00:00",
+    "summary": "Find the evidence that the design decisions behind your analytics pipelines still hold, with an audit you can run today.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_2206953383.jpeg",
     "tags": [],
     "industries": [],
-    "relevance_score": 12
-  },
-  {
-    "id": "542d0811571c",
-    "title": "SmallBusinessLoans Launches Alto: A Salesforce-Powered AI Agent for 24/7 SMB Financing Guidance - FF News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmhHY0VITHBpanFScVFIU18zS3Uyamw4MzMtbnc0TVE0RzlscTFhMXdBTjVMSEtIdHJxeWNuaThPWURGbUF1bnFUSFhuZ0lkZUlyT0lGaUdvYURUMTdPc2haR0pqWXdYSmFrLWM3UEtscWRrRVhpeVZ6NmpaRy1rRmQzVV96OFBaUnVyRlRqSzVaVndqdmJBTVB6aXpSZ2xuNGdYZmpzTHRLN0pYZXp2c0pNNA?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-09T16:26:39+00:00",
-    "summary": "SmallBusinessLoans Launches Alto: A Salesforce-Powered AI Agent for 24/7 SMB Financing Guidance FF News",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 11,
-    "also_covered_by": [
-      "Fierce Healthcare"
-    ]
-  },
-  {
-    "id": "536732a35b85",
-    "title": "From 1M to 15M: How High Scale Flow and the Time Queue Re-Architected Enterprise Queuing",
-    "url": "https://www.salesforce.com/blog/from-1m-to-15m-how-high-scale-flow-and-the-time-queue-re-architected-enterprise-queuing/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-09T17:49:30+00:00",
-    "summary": "How High Scale Flow and the E360 Time Queue became one engine for enterprise message rendering, and how the team scaled it from 1M to 15M messages per hour.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blog_header_rounded.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
     "relevance_score": 11
   },
   {
@@ -160,6 +156,21 @@
     "source_category": "salesforce",
     "published": "2026-12-07T16:03:00+00:00",
     "summary": "Salesforce Just Stopped Reporting Agentforce Revenue. Here's What It Means for Shareholders 24/7 Wall St.",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "f6eee2733414",
+    "title": "Salesforce Unveils Agent Identity and Agent Memory - Brief IA",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0ZMSWlRVWw2OE9NVThLM1NvUW9yRGdvSE9IN09JdG9EMHFaQlE5QzZpSGFqYUlIRVN1aHhMLTlqM05maDRUZG1TSWM2NlZCM1R4N3A4MjAtLXpBR2lvU3pIc3pwUFZ5NHVrNk1JT3JkamVRaVc1ZjhBcVo3RjN5Z1JnY0xWVnh2UDlaUQ?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-10T21:29:40+00:00",
+    "summary": "Salesforce Unveils Agent Identity and Agent Memory Brief IA",
     "image_url": null,
     "tags": [],
     "industries": [
@@ -180,7 +191,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
   },
   {
     "id": "2a9b472c4b87",
@@ -195,6 +206,6 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
   }
 ]
