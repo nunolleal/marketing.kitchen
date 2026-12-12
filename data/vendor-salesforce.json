@@ -13,7 +13,7 @@
       "retail",
       "industrial"
     ],
-    "relevance_score": 39
+    "relevance_score": 32
   },
   {
     "id": "89ccd1cb8aba",
@@ -28,53 +28,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 29
-  },
-  {
-    "id": "171698e5d0ee",
-    "title": "“Tired of Every CEO” Trumpeting AI Revenue at Old Software Firms, per SaaStr’s Jason Lemkin. Salesforce’s Silence Says Enough - TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNOThEY1BDQ3pyLXI3N1paX3hudTVKdTNQZDhjaC1CS0I5cEZoSVpjaTJGMVhvR1ZuS2wyLWpEMnc5a0ktZ1VHYl9mSUZrNG8wMU5Camh3NXU3V2hUSTZkQTBZN3IwUjJxTHlCVW5EbndORTB1T2VBSFFsZnJrWGM3NkN1NHQ4UlVSdXBsaGFTTjBlVkVVOER2cUIyWWFYbmZycnMzT2VndmxjZ3BUNkpJUXVhbFBxX2pXbTlydm1Wc0tJRE5nbXl3NUJTeDJCdU9CS3NadTVYZGlPZUlqR0FQM3dPbTNmV2dzR2RTSjF4c2pva3ZGNEZ2R3BGZ1lIUkoxcGRDTGtJSTdOTXpSaXJ5RXNkVkk?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-11T14:31:24+00:00",
-    "summary": "“Tired of Every CEO” Trumpeting AI Revenue at Old Software Firms, per SaaStr’s Jason Lemkin. Salesforce’s Silence Says Enough TIKR.com",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "436d20471053",
-    "title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
-    "url": "https://www.salesforce.com/blog/missionforce-foundry/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-11T20:17:11+00:00",
-    "summary": "At NVIDIA GTC Washington, D.C., Salesforce announced Missionforce Foundry, a sovereign AI platform that lets government agencies and regulated enterprises build, own, and deploy AI inside their own boundary. Foundry turns your agency’s…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Foundry.png",
-    "tags": [],
-    "industries": [
-      "tech",
-      "industrial"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "814bf38e8afb",
-    "title": "Proactive Intelligence Under the Hood: What the Agent Does, What Guides Your Action",
-    "url": "https://www.salesforce.com/blog/proactive-intelligence-under-the-hood-autonomous-insights/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-11T15:24:39+00:00",
-    "summary": "Follow an autonomous investigation from a change in churn to governed queries, computed evidence, and a ranked finding — and learn what to check before acting.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/autonomous-insights-under-hood_00-thumb.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 12
+    "relevance_score": 26
   },
   {
     "id": "718c25bef13a",
@@ -92,16 +46,19 @@
     "relevance_score": 10
   },
   {
-    "id": "36988b1f364e",
-    "title": "Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further? - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHhUT3lCa213RFdSbFZ0VXpUZ2RGNTcyd2k4c2dBMTA3RWdBNEVDcklZLUotdWFpT1N3MU9wTjhoX29xVUxMYU04X1hlb2ZJekZrOWwzZm1WcjRxcHlzYkExRmoyQXRLQThDdWNic2Zmdkd0ZWpYRXNSUVJFei1IQjVUaWNFYTVMZlVqOWlpR3JsRFRjd0FtWXRnalo?oc=5",
-    "source": "Salesforce AI",
+    "id": "436d20471053",
+    "title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
+    "url": "https://www.salesforce.com/blog/missionforce-foundry/",
+    "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-08T13:57:00+00:00",
-    "summary": "Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further? Yahoo Finance",
-    "image_url": null,
+    "published": "2026-12-11T20:17:11+00:00",
+    "summary": "At NVIDIA GTC Washington, D.C., Salesforce announced Missionforce Foundry, a sovereign AI platform that lets government agencies and regulated enterprises build, own, and deploy AI inside their own boundary. Foundry turns your agency’s…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Foundry.png",
     "tags": [],
-    "industries": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
     "relevance_score": 10
   },
   {
@@ -117,7 +74,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
   },
   {
     "id": "27059fcb766f",
@@ -133,22 +90,22 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
   },
   {
-    "id": "623f0f9eb7b1",
-    "title": "How to Start an Agency",
-    "url": "https://www.salesforce.com/blog/small-business/how-to-start-an-agency/",
+    "id": "814bf38e8afb",
+    "title": "Proactive Intelligence Under the Hood: What the Agent Does, What Guides Your Action",
+    "url": "https://www.salesforce.com/blog/proactive-intelligence-under-the-hood-autonomous-insights/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-11T14:00:00+00:00",
-    "summary": "You've got the skills and clients in mind — here's how to turn that into an agency that runs without running you.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image.jpeg",
+    "published": "2026-12-11T15:24:39+00:00",
+    "summary": "Follow an autonomous investigation from a change in churn to governed queries, computed evidence, and a ranked finding — and learn what to check before acting.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/autonomous-insights-under-hood_00-thumb.png",
     "tags": [],
     "industries": [
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
   },
   {
     "id": "3d28355c5455",
@@ -156,7 +113,7 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ05mOXlYNE01MHphNWRXRk8wY1FRT0l6alA1cllKYnZjczJvY1NhTHBRVXZlMDM1QXctemhSVVhIZkV6aGtHdktKX253a1pqdmhZWVg4M3E5cXFsaEJQczdnWUY2OE1Da1lOMWp3UFg2LUdoc3hlSjFxcWR2aEJZMUloWHMzbU8xTTZScllEcGZINmJDbXk4UjNPa0RBUQ?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-10T17:13:32+00:00",
+    "published": "2026-12-10T17:16:32+00:00",
     "summary": "Salesforce backs home-care AI startup Pulse via Agentforce fund Dealroom",
     "image_url": null,
     "tags": [],
@@ -164,7 +121,7 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 9
+    "relevance_score": 8
   },
   {
     "id": "6cf2064948ea",
@@ -180,7 +137,7 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 9
+    "relevance_score": 8
   },
   {
     "id": "ff5b102aeaac",
@@ -193,7 +150,22 @@
     "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_2206953383.jpeg",
     "tags": [],
     "industries": [],
-    "relevance_score": 9
+    "relevance_score": 8
+  },
+  {
+    "id": "623f0f9eb7b1",
+    "title": "How to Start an Agency",
+    "url": "https://www.salesforce.com/blog/small-business/how-to-start-an-agency/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-11T14:00:00+00:00",
+    "summary": "You've got the skills and clients in mind — here's how to turn that into an agency that runs without running you.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image.jpeg",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 8
   },
   {
     "id": "2a9b472c4b87",
@@ -208,6 +180,6 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 8
+    "relevance_score": 7
   }
 ]
