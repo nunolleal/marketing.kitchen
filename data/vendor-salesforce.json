@@ -1,5 +1,33 @@
 [
   {
+    "id": "50ee5f345514",
+    "title": "8 Search Engine Marketing (SEM) Tips for SMBs and Startups",
+    "url": "https://www.salesforce.com/blog/small-business/search-engine-marketing-tips/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T14:00:00+00:00",
+    "summary": "These practical search engine marketing tips can help your growing business show up right when customers are ready to buy.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_f21920.jpeg",
+    "tags": [],
+    "industries": [
+      "tech"
+    ],
+    "relevance_score": 48
+  },
+  {
+    "id": "0de708bff9c4",
+    "title": "Let’s Celebrate the 2026 Marketing Champions",
+    "url": "https://www.salesforce.com/blog/announcing-marketing-champions-2026/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T15:48:38+00:00",
+    "summary": "Meet the 2026 class of Marketing Champions, a group of exceptional marketers who are making an impact within their organizations and across the Trailblazer Community. Learn more about the program and how you could join the next class.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AstroBanner.webp",
+    "tags": [],
+    "industries": [],
+    "relevance_score": 48
+  },
+  {
     "id": "198816ff31bf",
     "title": "Does AI recommend your brand? Here’s how to show up and convert",
     "url": "https://www.salesforce.com/blog/commerce-ai-discovery-to-purchase/",
@@ -13,68 +41,115 @@
       "consumer",
       "industrial"
     ],
-    "relevance_score": 39
-  },
-  {
-    "id": "af5bf5d1e671",
-    "title": "Building Direct Sends from Email to Multichannel Messaging",
-    "url": "https://www.salesforce.com/blog/building-direct-sends-from-email-to-multichannel-messaging/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-15T14:13:37+00:00",
-    "summary": "When an order is confirmed, checkout has already decided to send a message. The Direct Send API lets it hand that decision to Marketing Cloud, first for email and now for SMS, WhatsApp, RCS, and Push. Here's how the High Scale Flow team built it and where it's headed next.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/direct_sends_hero_rounded.png",
-    "tags": [],
-    "industries": [
-      "tech",
-      "retail",
-      "industrial"
-    ],
     "relevance_score": 36
   },
   {
-    "id": "170643900da4",
-    "title": "What Do You Need in a Mobile CRM For Your Small Business? We’ve Got the List",
-    "url": "https://www.salesforce.com/blog/small-business/mobile-crm-for-small-business/",
+    "id": "7daba3dcb347",
+    "title": "Messaging Queues Explained: 4 Ways to Stop Noisy-Neighbor Delays",
+    "url": "https://www.salesforce.com/blog/messaging-queues/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-14T14:00:00+00:00",
-    "summary": "Your business runs in the palm of your hand with mobile CRM.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_a5f00e.png",
+    "published": "2026-12-16T16:33:33+00:00",
+    "summary": "A five-million-message burst shouldn't slow someone else's passcode. See how four techniques help messaging queues stay fair.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/messaging-queues-header.png",
+    "tags": [],
+    "industries": [
+      "media",
+      "industrial"
+    ],
+    "relevance_score": 17
+  },
+  {
+    "id": "21a4d168b5bb",
+    "title": "The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations",
+    "url": "https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T16:47:54+00:00",
+    "summary": "In 2026, the Salesforce Platform became the trusted foundation where humans and AI agents work side by side. Replay the year's biggest innovations in headless development, AI-powered building, and agentic security.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Create-Image-37403557.png",
+    "tags": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 17
+  },
+  {
+    "id": "30adf3cafeba",
+    "title": "Salesforce Named a Leader in the 2026 Gartner® Magic Quadrant™ for AI-Augmented Low-Code Application Platforms",
+    "url": "https://www.salesforce.com/blog/leader-2026-gartner-magic-quadrant-ai-augmented-low-code-application-platforms/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T16:14:34+00:00",
+    "summary": "Deploying custom applications and AI agents at scale requires complete confidence in data context and enterprise-grade guardrails. Here's how Salesforce can help.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/gartner-mq-card-1440x810-1.png",
+    "tags": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 16
+  },
+  {
+    "id": "df067d867135",
+    "title": "Will Data 360's Rising Adoption Strengthen Salesforce's AI Growth? - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDYxdnVRbWVSYldpVlk2S2FEZlJhaXFoSjhNX2pSLTlyb2Q0WjlvSlYxX2pyaFI5S1ZESkw1NG9yVDNTd1VnTWM1cmdQZjNiS0RKOGc4N3Ewb2ZVVXZoTThfMkhYcmVLTXFMYl9QNUNfbkZCcjlldS1Ib2xBT2x3ZVZDVjNMUzZpelFpcUU3cGVraEY0VmJvdEZWenFCX1hMMFE?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-16T12:14:00+00:00",
+    "summary": "Will Data 360's Rising Adoption Strengthen Salesforce's AI Growth? Yahoo Finance",
+    "image_url": null,
     "tags": [],
     "industries": [],
-    "relevance_score": 28
+    "relevance_score": 14
   },
   {
-    "id": "292e27049246",
-    "title": "With Campaign Agent, it’s not too late to reach holiday shoppers",
-    "url": "https://www.salesforce.com/blog/with-campaign-agent-its-not-too-late-to-reach-holiday-shoppers/",
+    "id": "66ee2e6aae2f",
+    "title": "Don’t DIY Build Your Comp Management Tool with AI. There’s a Better Way.",
+    "url": "https://www.salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-11T17:42:18+00:00",
-    "summary": "It's not too late to reach holiday shoppers. Tell Campaign Agent your goal, and build a campaign while shoppers are still shopping.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/campaign-agent-blog-header-holiday_c139ca.png",
-    "tags": [],
-    "industries": [
-      "retail",
-      "industrial"
-    ],
-    "relevance_score": 26
-  },
-  {
-    "id": "2848481fda0b",
-    "title": "1.83 Trillion Tokens Later: 5 Lessons from Scaling Enterprise AI at Salesforce",
-    "url": "https://www.salesforce.com/blog/enterprise-ai-inference/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-15T20:41:45+00:00",
-    "summary": "What Cyber Week and more than three years of building AI infrastructure taught us about agentic workloads, specialized models, and delivering intelligence at enterprise scale.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Globe-AdobeStock_2231380460.jpeg?w=5477",
+    "published": "2026-12-16T18:12:06+00:00",
+    "summary": "The DIY compensation planning trap is real — and costly. Here's what secure, AI-native comp management actually looks like.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2024/08/salesforceblogheader-final.jpg",
     "tags": [],
     "industries": [
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 14
+  },
+  {
+    "id": "efd5e2d1bfb2",
+    "title": "How Customer-Controlled AI Will Reshape Service",
+    "url": "https://www.salesforce.com/blog/how-customer-controlled-ai-will-reshape-service/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T19:36:11+00:00",
+    "summary": "To keep pace with customer-controlled AI agents, service and IT leaders must move beyond managing contact queues to delivering governed, verified outcomes.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Gemini_Generated_Image_2hkixq2hkixq2hki-1.jpeg",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 14
+  },
+  {
+    "id": "c3856f590841",
+    "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
+    "url": "https://www.salesforce.com/blog/blip-live-jev/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T15:38:19+00:00",
+    "summary": "Imagine asking a video assistant to let you know when someone begins pouring juice into a bottle. For several seconds, nothing relevant happens. Then pouring starts, and the assistant responds. As the same…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blip-live-jev.png",
+    "tags": [],
+    "industries": [
+      "media",
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 13
   },
   {
     "id": "f2c2285a9e21",
@@ -89,19 +164,22 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 13
+    "relevance_score": 12
   },
   {
-    "id": "99275737f5e2",
-    "title": "Design Inspo: 7 Small Business Websites to Boost Your Site Aesthetic",
-    "url": "https://www.salesforce.com/blog/small-business/small-business-website-design/",
-    "source": "Salesforce Blog",
+    "id": "78541e962b12",
+    "title": "Fulton Bank’s Move from AI Pilot to Production with Agentforce - Atrium AI",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2VQQm9GY093am1WeXdCbS1oelphOU9JLTgxNG9kRUctVF9FTGZXQUlQMktOOXAzcWlaUHlseEstSjY1RTFVTUlISjJzdFUwVVM3Wm9mdGVUd0MwME53NndYUktvdngzOVBRQVJuY09aZGxtRVNab2J5QkFsNHJpQmVxejZZVmRPdUw1VnNvcFB0TjlV?oc=5",
+    "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-15T14:00:00+00:00",
-    "summary": "Whether you’re starting out with a fresh website, or redesigning — these SMB sites are sure to inspire you.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_aaa90d.jpeg",
+    "published": "2026-12-16T19:43:21+00:00",
+    "summary": "Fulton Bank’s Move from AI Pilot to Production with Agentforce Atrium AI",
+    "image_url": null,
     "tags": [],
-    "industries": [],
+    "industries": [
+      "industrial",
+      "financial"
+    ],
     "relevance_score": 12
   },
   {
@@ -117,69 +195,7 @@
     "industries": [
       "tech"
     ],
-    "relevance_score": 12
-  },
-  {
-    "id": "bc96631fde60",
-    "title": "From Clicks to Code: AI-Powered Building for Salesforce Admins and Developers",
-    "url": "https://www.salesforce.com/blog/ai-building-tools-salesforce-admins-developers/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-14T15:59:00+00:00",
-    "summary": "Builder Central and Quick Pages are now generally available, bringing AI to every Salesforce builder, from clicks to code, with your org’s security built in.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/c5dc14a5-cfa7-4359-a6a2-d85a2b7db077-1.webp",
-    "tags": [],
-    "industries": [
-      "tech",
-      "industrial"
-    ],
     "relevance_score": 10
-  },
-  {
-    "id": "77b22967fc87",
-    "title": "Meet Paige, the Employee Service Agent Built to Resolve, Not Deflect",
-    "url": "https://www.salesforce.com/blog/paige-employee-service-agent/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-14T14:00:00+00:00",
-    "summary": "Paige fixes employee IT issues and fulfills requests right where people work, with no ticket or form needed.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blog-image-paige-campaign-activate-agents-across-your-enterprise-1x.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 9
-  },
-  {
-    "id": "436d20471053",
-    "title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
-    "url": "https://www.salesforce.com/blog/missionforce-foundry/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-11T20:17:11+00:00",
-    "summary": "At NVIDIA GTC Washington, D.C., Salesforce announced Missionforce Foundry, a sovereign AI platform that lets government agencies and regulated enterprises build, own, and deploy AI inside their own boundary. Foundry turns your agency’s…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Foundry.png",
-    "tags": [],
-    "industries": [
-      "tech",
-      "industrial"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "e3dded6e995d",
-    "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce - Salesforce",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenNydGFKa1MxdGd6TVlTRWpZZE4tcXpBMVJiN1dXbXFkRmE2S3U1b1VZVFAySUV3clZoRzg0Y2RTanZCeUNlcUtMMkdxNGczYXV2a0dsXzdBcWp1S1ZHak92VThUZFRidE9neElLMHBJbW9ENWlISTEwVzV4Z0paOHg5ZU1oVk9RdU8tRjVkdTRvUQ?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-14T18:02:26+00:00",
-    "summary": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce Salesforce",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 8
   },
   {
     "id": "3d28355c5455",
@@ -193,6 +209,21 @@
     "tags": [],
     "industries": [
       "tech",
+      "industrial"
+    ],
+    "relevance_score": 7
+  },
+  {
+    "id": "7082a12cc1a3",
+    "title": "Salesforce Agentforce: What It Is and What It Costs - Digital Boom",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3NUtTaUhyMkVsV0NXSzFGU1VJU3FEQ3Jyb2I3cEtlX2ZEYjZkXzBmbWs5S0JnN3ZDVk1yTjJBUDFSd1dDMGItWWRCT1N4ajJWQ2R5M2tJRWRBX1NtV2dhcmluNXg?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-13T23:41:19+00:00",
+    "summary": "Salesforce Agentforce: What It Is and What It Costs Digital Boom",
+    "image_url": null,
+    "tags": [],
+    "industries": [
       "industrial"
     ],
     "relevance_score": 7
