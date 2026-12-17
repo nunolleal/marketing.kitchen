@@ -1,28 +1,18 @@
 [
   {
-    "id": "0de708bff9c4",
-    "title": "Let’s Celebrate the 2026 Marketing Champions",
-    "url": "https://www.salesforce.com/blog/announcing-marketing-champions-2026/",
+    "id": "bd961a7aca40",
+    "title": "Inside the Interview: Top 5 Tips for Navigating the Software Engineering Hiring Process at Salesforce",
+    "url": "https://www.salesforce.com/blog/salesforce-software-engineering-interview-tips/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-16T15:48:38+00:00",
-    "summary": "Meet the 2026 class of Marketing Champions, a group of exceptional marketers who are making an impact within their organizations and across the Trailblazer Community. Learn more about the program and how you could join the next class.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AstroBanner.webp",
+    "published": "2026-12-17T05:37:41+00:00",
+    "summary": "Salesforce engineers write code that powers mission-critical workflows for the world’s largest organizations. The systems they build are trusted and AI-native, with humans and agents working together at every stage of the development…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Header-Option-2_-EE-CGC-2024-CHICAGO-Caleb-Pirtle-Michael-Barnum-Monisha-Murjani-10-EDITED.jpg",
     "tags": [],
-    "industries": [],
-    "relevance_score": 45
-  },
-  {
-    "id": "4ecb972ce391",
-    "title": "10 AI Trends for 2027: The Year AI Finishes What It Starts",
-    "url": "https://www.salesforce.com/blog/10-ai-trends-2027/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T23:50:29+00:00",
-    "summary": "What I'm hearing from customers, where I believe enterprise AI is headed, and ten opportunities for business leaders to turn AI ambition into business impact.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AI-Trends-2027_v2.jpg",
-    "tags": [],
-    "industries": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
     "relevance_score": 16
   },
   {
@@ -39,7 +29,7 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 14
   },
   {
     "id": "7daba3dcb347",
@@ -55,7 +45,7 @@
       "media",
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 14
   },
   {
     "id": "21a4d168b5bb",
@@ -71,22 +61,20 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 14
   },
   {
-    "id": "dea59976970f",
-    "title": "Fix Your Broken Workflows Before You Put AI Agents to Work",
-    "url": "https://www.salesforce.com/blog/fix-your-broken-workflows-before-you-put-ai-agents-to-work/",
+    "id": "4ecb972ce391",
+    "title": "10 AI Trends for 2027: The Year AI Finishes What It Starts",
+    "url": "https://www.salesforce.com/blog/10-ai-trends-2027/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-17T01:12:21+00:00",
-    "summary": "Every organization operates on two completely distinct levels: the ideal workflow carefully documented in executive slide decks, and the daily reality on the ground. When your frontline teams sit down to process an…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/05/design_ai_systems_CozyVisionary_Adobe.png",
+    "published": "2026-12-16T23:50:29+00:00",
+    "summary": "What I'm hearing from customers, where I believe enterprise AI is headed, and ten opportunities for business leaders to turn AI ambition into business impact.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AI-Trends-2027_v2.jpg",
     "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 15
+    "industries": [],
+    "relevance_score": 14
   },
   {
     "id": "a9037a3b5673",
@@ -101,7 +89,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 14
   },
   {
     "id": "df067d867135",
@@ -114,52 +102,22 @@
     "image_url": null,
     "tags": [],
     "industries": [],
-    "relevance_score": 14
-  },
-  {
-    "id": "bd080d9c5af2",
-    "title": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex - CX Today",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEhKYkY3WVNEMlJSYVl0NjFMUHpRSVZkQzRtblQybWQtLUhjYTJNaVpGR1IxdXVrcjB1LVF6emEydzNCemlqSHZzNHRfek83TkNEVHJRb0g3aFdiYVZKZzJURUxiRHR4and5VG8xeDFfWXVZRV82SWI5Ylhpa2xoRzhBQmdLUUxBRmJDRUZrcVdzX05SX3dYQU1aRTJ2Zw?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-16T20:33:09+00:00",
-    "summary": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex CX Today",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech"
-    ],
     "relevance_score": 13
   },
   {
-    "id": "be21cba54537",
-    "title": "Design Hierarchical Agent Networks That Scale",
-    "url": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/",
+    "id": "dea59976970f",
+    "title": "Fix Your Broken Workflows Before You Put AI Agents to Work",
+    "url": "https://www.salesforce.com/blog/fix-your-broken-workflows-before-you-put-ai-agents-to-work/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-17T03:41:39+00:00",
-    "summary": "Learn how to eliminate context bloat, align multi-tier AI agents to business capabilities and govern with Agent Fabric.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_211135856.jpg",
+    "published": "2026-12-17T01:12:21+00:00",
+    "summary": "Every organization operates on two completely distinct levels: the ideal workflow carefully documented in executive slide decks, and the daily reality on the ground. When your frontline teams sit down to process an…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/05/design_ai_systems_CozyVisionary_Adobe.png",
     "tags": [],
     "industries": [
       "industrial"
     ],
     "relevance_score": 13
-  },
-  {
-    "id": "66ee2e6aae2f",
-    "title": "Don’t DIY Build Your Comp Management Tool with AI. There’s a Better Way.",
-    "url": "https://www.salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T18:12:06+00:00",
-    "summary": "The DIY compensation planning trap is real — and costly. Here's what secure, AI-native comp management actually looks like.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2024/08/salesforceblogheader-final.jpg",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 12
   },
   {
     "id": "efd5e2d1bfb2",
@@ -177,19 +135,49 @@
     "relevance_score": 12
   },
   {
-    "id": "f2c2285a9e21",
-    "title": "Salesforce brings Agentforce and Data 360 to AWS Marketplace in New Zealand - Reseller News",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMnFMRmtWbV9QY01DU2RoQWtaRDBrR0tJRUI3d2F2TUVTRy0xR2JhUFRJMERkbVE4T0hvWERtRUhIeENDdXROSEZCaUFGazZ2clZ4QjNHWXp5WU5uWC1Rck00bHh3TU1Ra0xIR2ViOERaN3B5dDcwTVNnQWZhbE1yNnA1ZElqaWY5UGZZcGF3TGNtUVVjbWU3REpKSXBqZkRkRWZjekFsaWl5TGhQbVBPY04zalJLQlNuY2FQREtvMHc?oc=5",
+    "id": "bd080d9c5af2",
+    "title": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex - CX Today",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEhKYkY3WVNEMlJSYVl0NjFMUHpRSVZkQzRtblQybWQtLUhjYTJNaVpGR1IxdXVrcjB1LVF6emEydzNCemlqSHZzNHRfek83TkNEVHJRb0g3aFdiYVZKZzJURUxiRHR4and5VG8xeDFfWXVZRV82SWI5Ylhpa2xoRzhBQmdLUUxBRmJDRUZrcVdzX05SX3dYQU1aRTJ2Zw?oc=5",
     "source": "Salesforce AI",
     "source_category": "salesforce",
-    "published": "2026-12-15T23:33:41+00:00",
-    "summary": "Salesforce brings Agentforce and Data 360 to AWS Marketplace in New Zealand Reseller News",
+    "published": "2026-12-16T20:33:09+00:00",
+    "summary": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex CX Today",
     "image_url": null,
+    "tags": [],
+    "industries": [
+      "tech"
+    ],
+    "relevance_score": 12
+  },
+  {
+    "id": "be21cba54537",
+    "title": "Design Hierarchical Agent Networks That Scale",
+    "url": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-17T03:41:39+00:00",
+    "summary": "Learn how to eliminate context bloat, align multi-tier AI agents to business capabilities and govern with Agent Fabric.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_211135856.jpg",
     "tags": [],
     "industries": [
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 12
+  },
+  {
+    "id": "66ee2e6aae2f",
+    "title": "Don’t DIY Build Your Comp Management Tool with AI. There’s a Better Way.",
+    "url": "https://www.salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T18:12:06+00:00",
+    "summary": "The DIY compensation planning trap is real — and costly. Here's what secure, AI-native comp management actually looks like.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2024/08/salesforceblogheader-final.jpg",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 11
   },
   {
     "id": "78541e962b12",
@@ -222,20 +210,5 @@
       "industrial"
     ],
     "relevance_score": 7
-  },
-  {
-    "id": "7082a12cc1a3",
-    "title": "Salesforce Agentforce: What It Is and What It Costs - Digital Boom",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3NUtTaUhyMkVsV0NXSzFGU1VJU3FEQ3Jyb2I3cEtlX2ZEYjZkXzBmbWs5S0JnN3ZDVk1yTjJBUDFSd1dDMGItWWRCT1N4ajJWQ2R5M2tJRWRBX1NtV2dhcmluNXg?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-13T23:41:19+00:00",
-    "summary": "Salesforce Agentforce: What It Is and What It Costs Digital Boom",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 6
   }
 ]
