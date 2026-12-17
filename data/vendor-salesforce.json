@@ -1,20 +1,5 @@
 [
   {
-    "id": "50ee5f345514",
-    "title": "8 Search Engine Marketing (SEM) Tips for SMBs and Startups",
-    "url": "https://www.salesforce.com/blog/small-business/search-engine-marketing-tips/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T14:00:00+00:00",
-    "summary": "These practical search engine marketing tips can help your growing business show up right when customers are ready to buy.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_f21920.jpeg",
-    "tags": [],
-    "industries": [
-      "tech"
-    ],
-    "relevance_score": 48
-  },
-  {
     "id": "0de708bff9c4",
     "title": "Let’s Celebrate the 2026 Marketing Champions",
     "url": "https://www.salesforce.com/blog/announcing-marketing-champions-2026/",
@@ -25,55 +10,20 @@
     "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AstroBanner.webp",
     "tags": [],
     "industries": [],
-    "relevance_score": 48
+    "relevance_score": 45
   },
   {
-    "id": "198816ff31bf",
-    "title": "Does AI recommend your brand? Here’s how to show up and convert",
-    "url": "https://www.salesforce.com/blog/commerce-ai-discovery-to-purchase/",
+    "id": "4ecb972ce391",
+    "title": "10 AI Trends for 2027: The Year AI Finishes What It Starts",
+    "url": "https://www.salesforce.com/blog/10-ai-trends-2027/",
     "source": "Salesforce Blog",
     "source_category": "salesforce",
-    "published": "2026-12-15T23:18:14+00:00",
-    "summary": "Manual filtering, refinements, and keyword search are no longer the only way — or even the first way — to find products online. Whether they’re searching for a merino wool sweater or a…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/ai-product-discovery-2.png",
+    "published": "2026-12-16T23:50:29+00:00",
+    "summary": "What I'm hearing from customers, where I believe enterprise AI is headed, and ten opportunities for business leaders to turn AI ambition into business impact.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AI-Trends-2027_v2.jpg",
     "tags": [],
-    "industries": [
-      "consumer",
-      "industrial"
-    ],
-    "relevance_score": 36
-  },
-  {
-    "id": "7daba3dcb347",
-    "title": "Messaging Queues Explained: 4 Ways to Stop Noisy-Neighbor Delays",
-    "url": "https://www.salesforce.com/blog/messaging-queues/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T16:33:33+00:00",
-    "summary": "A five-million-message burst shouldn't slow someone else's passcode. See how four techniques help messaging queues stay fair.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/messaging-queues-header.png",
-    "tags": [],
-    "industries": [
-      "media",
-      "industrial"
-    ],
-    "relevance_score": 17
-  },
-  {
-    "id": "21a4d168b5bb",
-    "title": "The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations",
-    "url": "https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T16:47:54+00:00",
-    "summary": "In 2026, the Salesforce Platform became the trusted foundation where humans and AI agents work side by side. Replay the year's biggest innovations in headless development, AI-powered building, and agentic security.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Create-Image-37403557.png",
-    "tags": [],
-    "industries": [
-      "tech",
-      "industrial"
-    ],
-    "relevance_score": 17
+    "industries": [],
+    "relevance_score": 16
   },
   {
     "id": "30adf3cafeba",
@@ -89,7 +39,69 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 16
+    "relevance_score": 15
+  },
+  {
+    "id": "7daba3dcb347",
+    "title": "Messaging Queues Explained: 4 Ways to Stop Noisy-Neighbor Delays",
+    "url": "https://www.salesforce.com/blog/messaging-queues/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T16:33:33+00:00",
+    "summary": "A five-million-message burst shouldn't slow someone else's passcode. See how four techniques help messaging queues stay fair.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/messaging-queues-header.png",
+    "tags": [],
+    "industries": [
+      "media",
+      "industrial"
+    ],
+    "relevance_score": 15
+  },
+  {
+    "id": "21a4d168b5bb",
+    "title": "The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations",
+    "url": "https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-16T16:47:54+00:00",
+    "summary": "In 2026, the Salesforce Platform became the trusted foundation where humans and AI agents work side by side. Replay the year's biggest innovations in headless development, AI-powered building, and agentic security.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Create-Image-37403557.png",
+    "tags": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 15
+  },
+  {
+    "id": "dea59976970f",
+    "title": "Fix Your Broken Workflows Before You Put AI Agents to Work",
+    "url": "https://www.salesforce.com/blog/fix-your-broken-workflows-before-you-put-ai-agents-to-work/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-17T01:12:21+00:00",
+    "summary": "Every organization operates on two completely distinct levels: the ideal workflow carefully documented in executive slide decks, and the daily reality on the ground. When your frontline teams sit down to process an…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/05/design_ai_systems_CozyVisionary_Adobe.png",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 15
+  },
+  {
+    "id": "a9037a3b5673",
+    "title": "Connect Customers’ Personal Agents to Salesforce With a Gateway",
+    "url": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-17T03:20:03+00:00",
+    "summary": "Learn how the Personal Agent Protocol works, why to add a gateway, and what your org sees when a customer's personal agent acts.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_810670829.jpg?w=8736",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 15
   },
   {
     "id": "df067d867135",
@@ -105,6 +117,36 @@
     "relevance_score": 14
   },
   {
+    "id": "bd080d9c5af2",
+    "title": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex - CX Today",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEhKYkY3WVNEMlJSYVl0NjFMUHpRSVZkQzRtblQybWQtLUhjYTJNaVpGR1IxdXVrcjB1LVF6emEydzNCemlqSHZzNHRfek83TkNEVHJRb0g3aFdiYVZKZzJURUxiRHR4and5VG8xeDFfWXVZRV82SWI5Ylhpa2xoRzhBQmdLUUxBRmJDRUZrcVdzX05SX3dYQU1aRTJ2Zw?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-16T20:33:09+00:00",
+    "summary": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex CX Today",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "tech"
+    ],
+    "relevance_score": 13
+  },
+  {
+    "id": "be21cba54537",
+    "title": "Design Hierarchical Agent Networks That Scale",
+    "url": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-17T03:41:39+00:00",
+    "summary": "Learn how to eliminate context bloat, align multi-tier AI agents to business capabilities and govern with Agent Fabric.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_211135856.jpg",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 13
+  },
+  {
     "id": "66ee2e6aae2f",
     "title": "Don’t DIY Build Your Comp Management Tool with AI. There’s a Better Way.",
     "url": "https://www.salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm/",
@@ -117,7 +159,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 14
+    "relevance_score": 12
   },
   {
     "id": "efd5e2d1bfb2",
@@ -132,24 +174,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 14
-  },
-  {
-    "id": "c3856f590841",
-    "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
-    "url": "https://www.salesforce.com/blog/blip-live-jev/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T15:38:19+00:00",
-    "summary": "Imagine asking a video assistant to let you know when someone begins pouring juice into a bottle. For several seconds, nothing relevant happens. Then pouring starts, and the assistant responds. As the same…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blip-live-jev.png",
-    "tags": [],
-    "industries": [
-      "media",
-      "tech",
-      "industrial"
-    ],
-    "relevance_score": 13
+    "relevance_score": 12
   },
   {
     "id": "f2c2285a9e21",
@@ -164,7 +189,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 12
+    "relevance_score": 10
   },
   {
     "id": "78541e962b12",
@@ -179,21 +204,6 @@
     "industries": [
       "industrial",
       "financial"
-    ],
-    "relevance_score": 12
-  },
-  {
-    "id": "dfbd6b46d9a3",
-    "title": "Accessible by Design: Capitalizing on the Curb-Cut Effect",
-    "url": "https://www.salesforce.com/blog/accessibility-by-design-curb-cut-effect/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-16T03:33:55+00:00",
-    "summary": "Learn why accessibility starts with the architect and how to apply it to what you design.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_588862433.jpg?w=9216",
-    "tags": [],
-    "industries": [
-      "tech"
     ],
     "relevance_score": 10
   },
@@ -226,6 +236,6 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 7
+    "relevance_score": 6
   }
 ]
