@@ -31,7 +31,7 @@
     "industries": [
       "media"
     ],
-    "relevance_score": 55
+    "relevance_score": 52
   },
   {
     "id": "a00a0a03168a",
@@ -48,7 +48,10 @@
       "consumer",
       "industrial"
     ],
-    "relevance_score": 51
+    "relevance_score": 48,
+    "also_covered_by": [
+      "Forbes Business"
+    ]
   },
   {
     "id": "b37b52762f67",
@@ -66,25 +69,6 @@
       "industrial"
     ],
     "relevance_score": 47
-  },
-  {
-    "id": "22cef210cf6d",
-    "title": "Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying",
-    "url": "https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-    "source": "Digiday",
-    "source_category": "marketing",
-    "published": "2026-12-17T05:01:00+00:00",
-    "summary": "The holdco's U.K. media agency worked with Google to mechanize video buys – the project is a precursor to total agentic control of campaign activation.",
-    "image_url": "https://digiday.com/wp-content/uploads/sites/3/2026/04/robot-hand-digiday.webp",
-    "tags": [
-      "Media Buying"
-    ],
-    "industries": [
-      "media",
-      "tech",
-      "industrial"
-    ],
-    "relevance_score": 45
   },
   {
     "id": "2111d47debb6",
@@ -107,21 +91,23 @@
     "relevance_score": 44
   },
   {
-    "id": "ccb501c3eef8",
-    "title": "LatentView Analytics appoints Santosh Singh as Chief Marketing Officer - Exchange4Media",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmJGcFF2Ql9LZE1CVklfSVROQ2lhMnRYbm54LVNXc0NfTGdRVHZuaHh1ZS1nMVFHZDRCMko5X2FTUXVpT2xvVXNuQTNqV3U0c0VFeWRqdzNweTRhNjhEeHhWeVEzOEQ2S2VWb0VidFNtLXBlUFZEczQzeTZNcUhOOUUzT29fQkozVnRUV3gxU2tSMVpqZzROUzVGb3dBRUtYT2pkLThVQ3lUSUswWUhMSFZGaXZmTjBFTENlN2pVbkRtMjBLSllybEpwTjhGUDg?oc=5",
-    "source": "Marketing Strategy",
+    "id": "22cef210cf6d",
+    "title": "Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying",
+    "url": "https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "source": "Digiday",
     "source_category": "marketing",
-    "published": "2026-12-17T10:09:40+00:00",
-    "summary": "LatentView Analytics appoints Santosh Singh as Chief Marketing Officer Exchange4Media",
-    "image_url": null,
-    "tags": [],
+    "published": "2026-12-17T05:01:00+00:00",
+    "summary": "The holdco's U.K. media agency worked with Google to mechanize video buys – the project is a precursor to total agentic control of campaign activation.",
+    "image_url": "https://digiday.com/wp-content/uploads/sites/3/2026/04/robot-hand-digiday.webp",
+    "tags": [
+      "Media Buying"
+    ],
     "industries": [
       "media",
       "tech",
       "industrial"
     ],
-    "relevance_score": 39
+    "relevance_score": 41
   },
   {
     "id": "3ad3c74e7b7d",
@@ -176,40 +162,7 @@
       "tech",
       "retail"
     ],
-    "relevance_score": 35
-  },
-  {
-    "id": "371a155a5b4b",
-    "title": "DataQuark Introduces Agentic AI Solutions for Marketing Budget and Campaign Optimisation - MediaNews4U",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJyckI3ZXlHelFqLXBlX05yaGVzbTlXYnRQZHdmQjUxR0U1SWJodXlKYnJjY2tTNW94UGMzS2xRQzZ0TW83MmVIdWxWRU5rU240OGhMZkRFb1E1cVpwbmZGQ3d6b0ZZUnpaNFAzbk9RZENXa0FVWk9va0FVeE5nREszams5VTFxU01OOUNTd002RnlyZVY4UVMtdlU4S0s3X25OdFdLNFR4Vm5kMmVZWE5kVVU5dzct?oc=5",
-    "source": "Agentic Marketing",
-    "source_category": "ai_marketing",
-    "published": "2026-12-15T10:13:49+00:00",
-    "summary": "DataQuark Introduces Agentic AI Solutions for Marketing Budget and Campaign Optimisation MediaNews4U",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "media",
-      "industrial"
-    ],
-    "relevance_score": 33
-  },
-  {
-    "id": "083fe3e81e3c",
-    "title": "How brands can use attention measurement to optimize media buying - Ad Age",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw4WndPZVN1SllnZVhBbHlMVG0ybEs5RUIyUDBodzIwemZmSXJoQmx6UmFrM0tnaWlPU0VjMjk3b1d3Mktha1pXYm5pYnk2elFFbmRuUlJpZ0V3QzJ0ZTFUNTdfR0JPWHY1d0VYWWdicVZlWEdpWG5EY1ZiYVJTeTBpWVNaWTVFeC1fQXNSc1YzZw?oc=5",
-    "source": "Ad Age",
-    "source_category": "marketing",
-    "published": "2026-12-15T10:01:00+00:00",
-    "summary": "How brands can use attention measurement to optimize media buying Ad Age",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "media",
-      "consumer",
-      "industrial"
-    ],
-    "relevance_score": 23
+    "relevance_score": 31
   },
   {
     "id": "3723a45dede5",
@@ -231,7 +184,7 @@
       "media",
       "retail"
     ],
-    "relevance_score": 19
+    "relevance_score": 18
   },
   {
     "id": "ddd84a515280",
@@ -252,7 +205,7 @@
     "industries": [
       "media"
     ],
-    "relevance_score": 19
+    "relevance_score": 17
   },
   {
     "id": "5e253bf5387c",
@@ -271,46 +224,25 @@
       "media",
       "tech"
     ],
-    "relevance_score": 16
+    "relevance_score": 15
   },
   {
-    "id": "2393072ed50c",
-    "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
-    "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
-    "source": "Healthcare Dive",
-    "source_category": "industry_lifesciences",
-    "published": "2026-12-17T16:32:23+00:00",
-    "summary": "Hospitals’ median operating margin dropped to a near-low this year in October as uncompensated care costs surged. Researchers worry that hospitals won’t regain their footing before looming coverage losses.",
-    "image_url": "https://imgproxy.divecdn.com/Pn5Sz5wC09Z16L7Nvw1AMtJYgYt7mCQSdGxE1FILf2E/g:nowe:0:0/c:5760:3254/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDYwMjU3ODQ0LmpwZw==.webp",
-    "tags": [],
-    "industries": [
-      "media",
-      "industrial",
-      "lifesciences"
-    ],
-    "relevance_score": 14
-  },
-  {
-    "id": "f4f5fd0f64c4",
-    "title": "The Heartfelt True Story Behind Netflix’s ‘Give Me Some Sugah’—Is The Bakery Still Open?",
-    "url": "https://www.forbes.com/sites/monicamercuri/2026/12/17/the-heartfelt-true-story-behind-netflixs-give-me-some-sugah-is-the-bakery-still-open/",
-    "source": "Forbes Business",
+    "id": "b276fa8b3b9e",
+    "title": "Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents",
+    "url": "https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "source": "Digiday",
     "source_category": "marketing",
-    "published": "2026-12-17T17:20:23+00:00",
-    "summary": "Netflix’s No. 1 movie, “Give Me Some Sugah,” is based on an incredible true story. Find out what really happened and whether the Chicago bakery is still open.",
-    "image_url": "https://imageio.forbes.com/specials-images/imageserve/6b241516321468de7c7ebd22/0x0.jpg?width=960&precrop=1199%2C799%2Cx164%2Cy0",
+    "published": "2026-12-18T05:01:00+00:00",
+    "summary": "The research uncovers what will make consumers trust and use agents more, and guides marketers on how to transform their efforts to win those agents over.",
+    "image_url": "https://digiday.com/wp-content/uploads/sites/3/2026/10/agentic-traffic-digiday.jpg",
     "tags": [
-      "Hollywood & Entertainment",
-      "/hollywood-entertainment",
-      "Business",
-      "/business",
-      "Hollywood & Entertainment"
+      "Media Buying"
     ],
     "industries": [
       "media",
-      "tech"
+      "industrial"
     ],
-    "relevance_score": 14
+    "relevance_score": 15
   },
   {
     "id": "c0243a7e31f0",
@@ -334,14 +266,14 @@
     "relevance_score": 14
   },
   {
-    "id": "37068a2842c6",
-    "title": "IVE And OneRepublic At PUBG United Advance Gaming’s Crossover Push",
-    "url": "https://www.forbes.com/sites/hannahabraham/2026/12/17/ive-and-onerepublic-at-pubg-united-advance-gamings-crossover-push/",
+    "id": "153d11ddddc5",
+    "title": "‘Avengers: Doomsday’ Rotten Tomatoes Audience Score Comes In Much Higher Than Critics’ Score",
+    "url": "https://www.forbes.com/sites/timlammers/2026/12/17/avengers-doomsday-rotten-tomatoes-audience-score-comes-in-much-higher-than-critics-score/",
     "source": "Forbes Business",
     "source_category": "marketing",
-    "published": "2026-12-17T17:11:01+00:00",
-    "summary": "Entertainment crossovers are part of a wider trend within esports, mirroring past collaborations involving games like League of Legends as well as numerous K-pop artists.",
-    "image_url": "https://imageio.forbes.com/specials-images/imageserve/6b2392313093246c511547e1/0x0.jpg?width=960&precrop=1616%2C909%2Cx62%2Cy171",
+    "published": "2026-12-18T04:26:50+00:00",
+    "summary": "While Robert Downey Jr.'s \"Avengers: Doomsday\" was doomed by the critics, audiences are reacting to the movie in much more postive way.",
+    "image_url": "https://imageio.forbes.com/specials-images/imageserve/6b24b37ad07133a0a9ffea52/0x0.jpg?width=960",
     "tags": [
       "Hollywood & Entertainment",
       "/hollywood-entertainment",
@@ -353,49 +285,22 @@
       "media",
       "industrial"
     ],
-    "relevance_score": 13
+    "relevance_score": 14
   },
   {
-    "id": "5d54ad0a18f3",
-    "title": "Alaska Kelp Farmers Are Betting The Next Industry Grows In The Ocean",
-    "url": "https://www.forbes.com/sites/eshachhabra/2026/12/17/alaska-kelp-farmers-are-betting-the-next-industry-grows-in-the-ocean/",
-    "source": "Forbes Business",
-    "source_category": "marketing",
-    "published": "2026-12-17T17:40:53+00:00",
-    "summary": "Seaweed is the hottest new ingredient, found in food, skincare, and agriculture, to name a few. But can we build an American supply chain for it in Alaska?",
-    "image_url": "https://imageio.forbes.com/specials-images/imageserve/6b2331287dbd002ee5f25743/0x0.jpg?width=960&precrop=1250%2C702%2Cx0%2Cy0",
-    "tags": [
-      "Entrepreneurs",
-      "/entrepreneurs",
-      "Small Business",
-      "/small-business",
-      "Entrepreneurs"
-    ],
+    "id": "2393072ed50c",
+    "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
+    "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
+    "source": "Healthcare Dive",
+    "source_category": "industry_lifesciences",
+    "published": "2026-12-17T16:32:23+00:00",
+    "summary": "Hospitals’ median operating margin dropped to a near-low this year in October as uncompensated care costs surged. Researchers worry that hospitals won’t regain their footing before looming coverage losses.",
+    "image_url": "https://imgproxy.divecdn.com/Pn5Sz5wC09Z16L7Nvw1AMtJYgYt7mCQSdGxE1FILf2E/g:nowe:0:0/c:5760:3254/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDYwMjU3ODQ0LmpwZw==.webp",
+    "tags": [],
     "industries": [
       "media",
-      "industrial"
-    ],
-    "relevance_score": 13
-  },
-  {
-    "id": "cda49e147fe6",
-    "title": "‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record",
-    "url": "https://www.forbes.com/sites/paultassi/2026/12/17/avengers-doomsday-sets-a-rotten-tomatoes-review-score-record/",
-    "source": "Forbes Business",
-    "source_category": "marketing",
-    "published": "2026-12-17T20:01:39+00:00",
-    "summary": "'Avengers: Doomsday' has a Rotten Tomatoes review score from critics, and so far it's an unfortunate record for Marvel.",
-    "image_url": "https://imageio.forbes.com/specials-images/imageserve/6a9826217061aeef29600a80/0x0.jpg",
-    "tags": [
-      "Gaming",
-      "/gaming",
-      "Innovation",
-      "/innovation",
-      "Gaming"
-    ],
-    "industries": [
-      "media",
-      "industrial"
+      "industrial",
+      "lifesciences"
     ],
     "relevance_score": 13
   },
@@ -460,6 +365,28 @@
     "relevance_score": 12
   },
   {
+    "id": "5d54ad0a18f3",
+    "title": "Alaska Kelp Farmers Are Betting The Next Industry Grows In The Ocean",
+    "url": "https://www.forbes.com/sites/eshachhabra/2026/12/17/alaska-kelp-farmers-are-betting-the-next-industry-grows-in-the-ocean/",
+    "source": "Forbes Business",
+    "source_category": "marketing",
+    "published": "2026-12-17T17:40:53+00:00",
+    "summary": "Seaweed is the hottest new ingredient, found in food, skincare, and agriculture, to name a few. But can we build an American supply chain for it in Alaska?",
+    "image_url": "https://imageio.forbes.com/specials-images/imageserve/6b2331287dbd002ee5f25743/0x0.jpg?width=960&precrop=1250%2C702%2Cx0%2Cy0",
+    "tags": [
+      "Entrepreneurs",
+      "/entrepreneurs",
+      "Small Business",
+      "/small-business",
+      "Entrepreneurs"
+    ],
+    "industries": [
+      "media",
+      "industrial"
+    ],
+    "relevance_score": 12
+  },
+  {
     "id": "2b1ca0b3bc0f",
     "title": "DataQuark launches agentic AI tools Atlas and AreaIQ - MediaBrief",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUFE2MFR3eGFRV1g2QV9sYUc0RUxpV25rOTdXOGxibHMwcC1wdU80UmZiTHJNTmpGc2tuYVk2YU8zb2JTQjdmTDA0R0ZsandVeUpHUS15QmgxNmlDOTRoU3NlT0JDWUc1QUVNelVOcEU3UlB2R3h1RzVWd3NpRUU?oc=5",
@@ -473,7 +400,7 @@
       "media",
       "industrial"
     ],
-    "relevance_score": 11
+    "relevance_score": 10
   },
   {
     "id": "816dac41db86",
@@ -489,23 +416,7 @@
       "media",
       "industrial"
     ],
-    "relevance_score": 11
-  },
-  {
-    "id": "b281c10b8e3f",
-    "title": "DOJ report: Customers ‘debanked’ based on politics and religion - https://www.nxsmediawire.com/",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTNrQmRmNG9yX3FNWTZtaUd2ZHdWNHRYR1JPdkZ4b0FFaUFvTkN0akx4NEZxV3RDMFlmcHVoVG02UjA2dXZFRDVwLUlWbHliTE56NnpTS2NEMTNSLTFGeURzeDlYWThEY3FrZjRZOWxvVmRvb3hYR04ycHd2MEdxSlB5TEhTUVc5b0dwVlZJMUZ0WGdBd21sQUlWZw?oc=5",
-    "source": "Banking",
-    "source_category": "industry_financial",
-    "published": "2026-12-18T00:56:28+00:00",
-    "summary": "DOJ report: Customers ‘debanked’ based on politics and religion https://www.nxsmediawire.com/",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "media",
-      "financial"
-    ],
-    "relevance_score": 11
+    "relevance_score": 10
   },
   {
     "id": "9290d771d6e3",
@@ -523,7 +434,23 @@
       "media",
       "industrial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
+  },
+  {
+    "id": "b281c10b8e3f",
+    "title": "DOJ report: Customers ‘debanked’ based on politics and religion - https://www.nxsmediawire.com/",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTNrQmRmNG9yX3FNWTZtaUd2ZHdWNHRYR1JPdkZ4b0FFaUFvTkN0akx4NEZxV3RDMFlmcHVoVG02UjA2dXZFRDVwLUlWbHliTE56NnpTS2NEMTNSLTFGeURzeDlYWThEY3FrZjRZOWxvVmRvb3hYR04ycHd2MEdxSlB5TEhTUVc5b0dwVlZJMUZ0WGdBd21sQUlWZw?oc=5",
+    "source": "Banking",
+    "source_category": "industry_financial",
+    "published": "2026-12-18T00:56:28+00:00",
+    "summary": "DOJ report: Customers ‘debanked’ based on politics and religion https://www.nxsmediawire.com/",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "media",
+      "financial"
+    ],
+    "relevance_score": 9
   },
   {
     "id": "fda7e8cc9b43",
@@ -541,6 +468,22 @@
       "financial"
     ],
     "relevance_score": 7
+  },
+  {
+    "id": "0b3b3534ae06",
+    "title": "How advertisers can keep AI media-buying agents aligned with business priorities - Ad Age",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcURZTmU2ZTdLTzVVM3kxakdMbzJlR1VRdEpqRlprb0ZWWmxPLTltVGVxZ1lfSUlSS0o2TnUzQlhnbUdaMXpHblpqekYtT3NyM3ExekNhNjVEX3NPbHdLTzRJeGJVa1JsbTFJNWF1V0JHdnNNWVlLVzRVek05WDdnM0VNeFYweHg1VFh1UUdHWVFZM1lVR2xLR1BPODdNc0ZsS0N1S2J1WFAzeVVsYVA1Unp4cU93Zw?oc=5",
+    "source": "Ad Age",
+    "source_category": "marketing",
+    "published": "2026-12-16T10:00:00+00:00",
+    "summary": "How advertisers can keep AI media-buying agents aligned with business priorities Ad Age",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "media",
+      "industrial"
+    ],
+    "relevance_score": 6
   },
   {
     "id": "b47715f0cedd",
