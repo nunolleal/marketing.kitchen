@@ -10,7 +10,7 @@
     "image_url": null,
     "tags": [],
     "industries": [],
-    "relevance_score": 42
+    "relevance_score": 36
   },
   {
     "id": "cdfd894f2025",
@@ -25,7 +25,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 32
+    "relevance_score": 29
   },
   {
     "id": "0c4d1e9d1686",
@@ -42,7 +42,7 @@
       "industrial",
       "lifesciences"
     ],
-    "relevance_score": 29
+    "relevance_score": 26
   },
   {
     "id": "41c44272da3d",
@@ -69,21 +69,6 @@
     "tags": [],
     "industries": [
       "tech",
-      "industrial"
-    ],
-    "relevance_score": 11
-  },
-  {
-    "id": "30a8b5eb0f80",
-    "title": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
-    "url": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-18T14:55:47+00:00",
-    "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place. Here’s what we learned from the rollout and how sellers using Salesforce in Claude save an average of 3.2 hours a week.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Woman-at-desk.png",
-    "tags": [],
-    "industries": [
       "industrial"
     ],
     "relevance_score": 10
@@ -144,6 +129,21 @@
     "tags": [],
     "industries": [
       "tech",
+      "industrial"
+    ],
+    "relevance_score": 9
+  },
+  {
+    "id": "30a8b5eb0f80",
+    "title": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
+    "url": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-18T14:55:47+00:00",
+    "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place. Here’s what we learned from the rollout and how sellers using Salesforce in Claude save an average of 3.2 hours a week.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Woman-at-desk.png",
+    "tags": [],
+    "industries": [
       "industrial"
     ],
     "relevance_score": 9
