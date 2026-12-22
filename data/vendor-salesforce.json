@@ -5,12 +5,12 @@
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1TYUdxcV9EVGZiMEhkY08wVkd0amZ3TG8yelVablFnX2JlaDVKV1VoaUw4VzdGRHF6WkgzUDFfZUI1VjJydzBJNFhqc3dETktVNVdFbVlITXhrM0pOSE42clNNZGxRZjBwVUJoR3hvYXFLSmRTNTljVWRrcmhSN0JHZTQ1U2RUY1E?oc=5",
     "source": "Salesforce Marketing",
     "source_category": "salesforce",
-    "published": "2026-12-22T11:11:25+00:00",
+    "published": "2026-12-22T11:18:02+00:00",
     "summary": "Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy CX Today",
     "image_url": null,
     "tags": [],
     "industries": [],
-    "relevance_score": 47
+    "relevance_score": 44
   },
   {
     "id": "3306bfddfeb2",
@@ -23,20 +23,7 @@
     "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_f35b80.jpeg",
     "tags": [],
     "industries": [],
-    "relevance_score": 43
-  },
-  {
-    "id": "4a3ee0c9b41b",
-    "title": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan - Digital Boom",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YM0h4aDJ4MGV2Yzlob3kwY0laU29TcDBzNmc4bVQ3bUo2cUt4ckE3STBZUGZqaG9LdjBnbExiUURqQTlkMnlRMmxSSkxkUC1PQWEw?oc=5",
-    "source": "Salesforce AI",
-    "source_category": "salesforce",
-    "published": "2026-12-20T06:14:14+00:00",
-    "summary": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan Digital Boom",
-    "image_url": null,
-    "tags": [],
-    "industries": [],
-    "relevance_score": 26
+    "relevance_score": 40
   },
   {
     "id": "0c4d1e9d1686",
@@ -56,6 +43,21 @@
     "relevance_score": 23
   },
   {
+    "id": "b2deff19405e",
+    "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+    "url": "https://www.salesforce.com/blog/agent-swarm/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-22T16:17:37+00:00",
+    "summary": "More AI agents don’t automatically make a better team. What matters is whether there’s meaningful work to share and whether agents can effectively build on each other’s contributions. The Rise of Agent Swarms…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/swarmblogimage.png",
+    "tags": [],
+    "industries": [
+      "industrial"
+    ],
+    "relevance_score": 13
+  },
+  {
     "id": "1b2bcec937c6",
     "title": "7 Ways Startups Are Using AI Virtual Sales Assistants",
     "url": "https://www.salesforce.com/blog/small-business/ai-virtual-sales-assistants-for-startups/",
@@ -72,19 +74,6 @@
     "relevance_score": 12
   },
   {
-    "id": "7a42b0a035d4",
-    "title": "BLIP-Live-MoD: Teaching Ambient AI Not Just When to Speak, But What to Observe",
-    "url": "https://www.salesforce.com/blog/blip-live-mod/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-21T17:06:11+00:00",
-    "summary": "Picture a network technician leaning into a dense server rack wearing AI-powered smart glasses. A standard RGB camera captures dozens of cables, ports, and labels all at once. Without gaze sensors, also known…",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blip-live-mod-image.png",
-    "tags": [],
-    "industries": [],
-    "relevance_score": 11
-  },
-  {
     "id": "59b252b92c8d",
     "title": "5 AI Compliance Tips For Startups",
     "url": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/",
@@ -98,6 +87,19 @@
       "tech",
       "industrial"
     ],
+    "relevance_score": 9
+  },
+  {
+    "id": "7a42b0a035d4",
+    "title": "BLIP-Live-MoD: Teaching Ambient AI Not Just When to Speak, But What to Observe",
+    "url": "https://www.salesforce.com/blog/blip-live-mod/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-21T17:06:11+00:00",
+    "summary": "Picture a network technician leaning into a dense server rack wearing AI-powered smart glasses. A standard RGB camera captures dozens of cables, ports, and labels all at once. Without gaze sensors, also known…",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blip-live-mod-image.png",
+    "tags": [],
+    "industries": [],
     "relevance_score": 9
   },
   {
@@ -158,21 +160,6 @@
       "industrial"
     ],
     "relevance_score": 8
-  },
-  {
-    "id": "f2cded2b1af2",
-    "title": "The Three Shifts That Will Define Enterprise AI Next Year",
-    "url": "https://www.salesforce.com/blog/three-shifts-enterprise-ai-2027/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-17T18:56:58+00:00",
-    "summary": "I get asked every December what will change in enterprise AI, and in most years the honest answer is that the models will get better while the work stays roughly where it was. …",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Three-shifts-shaping-trusted-enterprise-AI.png",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 7
   },
   {
     "id": "219386839aa3",
