@@ -43,7 +43,7 @@
       "tech",
       "industrial"
     ],
-    "relevance_score": 15
+    "relevance_score": 14
   },
   {
     "id": "7a42b0a035d4",
@@ -56,7 +56,20 @@
     "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/blip-live-mod-image.png",
     "tags": [],
     "industries": [],
-    "relevance_score": 14
+    "relevance_score": 12
+  },
+  {
+    "id": "41c44272da3d",
+    "title": "2026 in Review: What Salesforce Architects Need to Know",
+    "url": "https://www.salesforce.com/blog/salesforce-architects-2026-year-in-review/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-17T17:31:25+00:00",
+    "summary": "Discover new architecture guidance, learning experiences, and opportunities to connect with the Salesforce Architect Community.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/2026-In-Review-1.png",
+    "tags": [],
+    "industries": [],
+    "relevance_score": 10
   },
   {
     "id": "f87a64a7fd7b",
@@ -71,19 +84,6 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 11
-  },
-  {
-    "id": "41c44272da3d",
-    "title": "2026 in Review: What Salesforce Architects Need to Know",
-    "url": "https://www.salesforce.com/blog/salesforce-architects-2026-year-in-review/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-17T17:31:25+00:00",
-    "summary": "Discover new architecture guidance, learning experiences, and opportunities to connect with the Salesforce Architect Community.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/2026-In-Review-1.png",
-    "tags": [],
-    "industries": [],
     "relevance_score": 10
   },
   {
@@ -177,6 +177,22 @@
     "relevance_score": 7
   },
   {
+    "id": "219386839aa3",
+    "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Detroit Free Press",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYzQzUUdVRHA3LThNQnV2a0ZhT2NTeFMtSHdSY3FFUkRMYllmUlZQQ2hQZGFNLTlJSVhqYU8wbWpQcTgzT3VOdk9QVWNDOVhFSzAwa1BCUzN0RFJzVlB1cmxxTWhtemVqRW5KX3cya0tyWGNWUGxieW1Ic3dNT1hJeXpSOThES2tLS0RVSE1KbFRUX3RnM3B1Zk93Z2VObFY4TDN1clUyMEFKRU1yUGZHSFUyWElhcUExcWtDQ3dJR1BidnZQb2VKTTVLSWJfSkQ0ZzNGQURqcmJ2QjN6Y2hmaF8ya0VSR1RvNXh3MEt3?oc=5",
+    "source": "Salesforce AI",
+    "source_category": "salesforce",
+    "published": "2026-12-18T11:58:03+00:00",
+    "summary": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce Detroit Free Press",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "tech",
+      "industrial"
+    ],
+    "relevance_score": 7
+  },
+  {
     "id": "7b419b027af4",
     "title": "Groupe Hueber Assurances scales customer service with Salesforce AI - kpmg.com",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRTFHUmozVHVWRDFtOTA0TnFVZ0hXNklQUFdCdWhaR0IyUF80SDZYQ2tFXzVuMExUWmYyc0lLbE93WllyUUktdHRvZUhlRG5GVjRoRk5BVml3cmY0YlBkeUNzM1pId3dvUGZtak1PZU9hbGtPUExKb3pMdXF2d3dUTjFsVzJuVWhsMldJQ2dIVU5FZDd4T0pfWkk1a0RRX3JxTG50bWtscFBTb1dtT3B3?oc=5",
@@ -187,6 +203,6 @@
     "image_url": null,
     "tags": [],
     "industries": [],
-    "relevance_score": 7
+    "relevance_score": 6
   }
 ]
