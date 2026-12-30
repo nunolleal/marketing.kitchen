@@ -20,7 +20,7 @@
       "consumer",
       "financial"
     ],
-    "relevance_score": 51
+    "relevance_score": 45
   },
   {
     "id": "f24d46f51640",
@@ -58,29 +58,7 @@
       "industrial",
       "financial"
     ],
-    "relevance_score": 16
-  },
-  {
-    "id": "0f834b900011",
-    "title": "AT&T Review: Reliable Service, No Frills",
-    "url": "https://www.wired.com/review/att-wireless/",
-    "source": "Wired",
-    "source_category": "ai",
-    "published": "2026-12-29T10:30:00+00:00",
-    "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
-    "image_url": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
-    "tags": [
-      "Gear",
-      "Gear / Reviews",
-      "Gear / Products / Phones",
-      "Shopping",
-      "carriers"
-    ],
-    "industries": [
-      "telecom",
-      "financial"
-    ],
-    "relevance_score": 13
+    "relevance_score": 15
   },
   {
     "id": "b72d8dcc7a72",
@@ -95,24 +73,72 @@
     "industries": [
       "financial"
     ],
-    "relevance_score": 13,
+    "relevance_score": 12,
     "also_covered_by": [
-      "Salesforce AI"
+      "Salesforce AI",
+      "Wall Street",
+      "Banking"
     ]
   },
   {
-    "id": "1e5b15976ead",
-    "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027 - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5",
-    "source": "Wall Street",
+    "id": "9f48a2321c6b",
+    "title": "The biggest fintech trends of 2026 - Finextra Research",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckFza2xVM1VaZ1RfMUxRR2hQWkdGY3BYUzlFX3NDRXp0elN4Tk5fekNHdC1iMDBlbVFNT3BlczNPaU4xaHQwcTYzMEw5U043Q3BIdEcxZ3A3c1NrNXJzejVsM2R0Y0RXc0FfUXljV0xNeFJVbVo1SUtIX0VpMW54YkFFZw?oc=5",
+    "source": "Fintech",
     "source_category": "industry_financial",
-    "published": "2026-12-29T11:40:59+00:00",
-    "summary": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027 CNBC",
+    "published": "2026-12-30T09:00:00+00:00",
+    "summary": "The biggest fintech trends of 2026 Finextra Research",
     "image_url": null,
     "tags": [],
     "industries": [
-      "tech",
+      "industrial",
+      "financial"
+    ],
+    "relevance_score": 12
+  },
+  {
+    "id": "c1b5122e21a4",
+    "title": "Ranked: The 21 European stock markets that beat Wall Street in 2026 - Euronews",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG1vRlZ0RXJ6OEVBNVVsWDV6ZzNmTjdubTlrajFHbWViNUJ3UG1EV1JfMHhHM0RVQ2pWei05NTJmdTdvZ0xkZm1lWnRiTzhfS3VnbEEyc2padVBKcWpzV0xIUHlzWk51QjRIdFV0TFhLZG5GV2ozQUpoM3RvMkRtb0JLQTVUZ0tud2pkVXhEbXpoZ3FTb3lEekRVdklVdlpGcF9OUlF3dVpBTjNkaXI5Z0hsZ3NWQQ?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T09:48:18+00:00",
+    "summary": "Ranked: The 21 European stock markets that beat Wall Street in 2026 Euronews",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "financial"
+    ],
+    "relevance_score": 12
+  },
+  {
+    "id": "dc0bdf24eb19",
+    "title": "2027 S&P 500 targets: what Wall Street's top banks expect - Opening Bell Daily",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3ZuUG5xSWZxUDlDQ3NtTG9neVVSWk9zOGVJMElNVWF6ZlBlSmM3bzZ2bnd3YmJJaVVXY1VKN3JVbXhMdVRtR2ZpSzZ1TG13c3poTlFxZEcxZEpXUzh3Qlk3VzFFQmN6eGtSZUh0OC1LeUNZZnZ4U1hBRThfM3J6bFNQaUlqZ2FMdVg5X2JiakZqbGxNLTFnRm1wMTVxS3JHMEU3RzVR?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T10:53:47+00:00",
+    "summary": "2027 S&P 500 targets: what Wall Street's top banks expect Opening Bell Daily",
+    "image_url": null,
+    "tags": [],
+    "industries": [
       "retail",
+      "industrial",
+      "financial"
+    ],
+    "relevance_score": 12
+  },
+  {
+    "id": "7387b34aa374",
+    "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits - Decrypt",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNXJ3akNRczluc3FlbUtPc3VmaUZ0Z1ZLNmQ3c0w5UnJvM2tNd3JvRTlxN1VoMFFSR2Znd3NNcGZJdUs4UmtMSEk3NHQ2STcwMHgwdFNhMFBpd1NlYUEyNmhEQ0h2bmctdzJyZ0plWVdxTElNcXh0ZW9XZHAwWk54YVJzTk5fLUUxOTYxSXNqaVo1WUE5S3hibk9DUEdtUQ?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T11:01:03+00:00",
+    "summary": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits Decrypt",
+    "image_url": null,
+    "tags": [],
+    "industries": [
       "financial"
     ],
     "relevance_score": 12
@@ -132,65 +158,16 @@
       "industrial",
       "financial"
     ],
-    "relevance_score": 12
-  },
-  {
-    "id": "5183527c3530",
-    "title": "Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. W - The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPd1lZY2JXNnNqZ09pbDVHdzdEVlpJb1JidUVqZkpTSS15UWlxcXRDTFRvYndFSDVZYll6YWJSczM5MGJFb055OXZMcUtVeUJfTnFlTE8xalpiSXE0OUdzZFJxRF9Ydnd6TXhqeUNNU0xMWGtmSnJRTDRCX056SUdFSFJZUDBlRWNpUkNsdnZBNkhKS2F1dTF6cWVBdjBYX2p1OXZ1U0p6TENTLUZVbElUQm40NmFnUmVDUk03b2JSVGJlemQyZ2VITmRuNkZwYVhETHd6NVBJWVJiM2dwang5b1VKVldTNjZYV3R0TTFFTWE2UFlKRnVMUUYxaXhPa19WYTEzYzY0aXVwQURZVlJiZ2l3T3VRX2pPYjFXYnZpeTFZQlJZOE5keUpWY0RaY05FV3Vvc0pB0gG7AkFVX3lxTE9EV2Nya2VsTG56Y2o4a2ItZTZMd0FnWmF2WmVBb1ZEcFV6ekZrcGFlUWtYOURFbzlMQjlKc2dpNmgwc3NTVnVlWnRYZkZ6Z0JReFZURU43RnRSUnNnclgwcnR6U1NHYmhIdUR4cVQ3dGFob21CSHluSmZCSGRqV0RmbW9MZlZ0NWhfcVNsRlpGX2pQbmZ6N29BTkFaSktaeEV3a2h3U251Qmk2c0xYaS1FMmpDUFVwc09kdlFJcDJMY2N6OXA2aFpJSi0wWDQzSHg4eFZTN1ZNRzc5akx6WTVEc0EyRi1ZaFhHZzFheC01Z3FLMWtMdmFYMGFGX052SGVqT3FJTGc4VDhoUkZKOXJuN1ltVGhtRXdRNVV1Y1JBbzY4ellwaGhDNTFtZGlXbW9OVjlwN1pLUHZhMA?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T20:34:49+00:00",
-    "summary": "Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. W The Economic Times",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 12
-  },
-  {
-    "id": "4c65d0ed9cd1",
-    "title": "Publicis investment vet John Muszynski finally goes on the record before stepping down",
-    "url": "https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-    "source": "Digiday",
-    "source_category": "marketing",
-    "published": "2026-12-28T05:01:00+00:00",
-    "summary": "The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.",
-    "image_url": "https://digiday.com/wp-content/uploads/sites/3/2026/11/02.jpg",
-    "tags": [
-      "Media Buying"
-    ],
-    "industries": [
-      "media",
-      "industrial",
-      "financial"
-    ],
     "relevance_score": 11
   },
   {
-    "id": "7ba10f48b0dc",
-    "title": "Traffic Alert: Lanes closed at intersection of Comanche and Eubank in northeast ABQ - KRQE",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGlyU2pLa2Jzc09oWTh0d3doZHJUTk5iSllIWm4yV2dsVUVObDNrcC1RQWNjeE42djVNTTNfNjdQSmdyeXJubUlSRVl0VXVwTmhYdDd4SUlMREhZSWcxOExGaWdic0JGdlcyT3lZUjBEX0FoSEhVWUt5ZDFlWl91OTZLd2NJeUNRQWpXSnluNndRUmMtTERsZl9kTmR6Qml4eG5HT3ZFbXloTlJnRXd6UkZfRzdWcVRDQkHSAb8BQVVfeXFMUDB6dkI0cThaMFRiYjdwMGRUa3VoUW8xcUVPNEZveVJ4OU95QjRjWHIwSzRVcUpjdkNHdURQNjg5OTJGdndYclZnWkZnaDVOTFVDeGFXTXkxdHVMYzExWVhZT3JTWTdKdFJpSkV4djVTWldTcTNXZVYwblBrNzc4bURGUnctTXlrcWRxaGdTOU8tU25hVDFjY0RHakE2bElCZjNJOW8zbEdKOTFvU285NVVZQ3VBOFh4TURpcmRlM28?oc=5",
-    "source": "Adobe",
-    "source_category": "adobe",
-    "published": "2026-12-29T17:26:30+00:00",
-    "summary": "Traffic Alert: Lanes closed at intersection of Comanche and Eubank in northeast ABQ KRQE",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 11
-  },
-  {
-    "id": "10b9e71b2272",
-    "title": "Fintech Payment Entities Lead 2026 Financial Cyber Incidents - Mexico Business News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZwS1R4cVNrOTN6c0xQa2tjSUNFcFJqRGVqRjVWM3pNdUtGVHBkMGhfR1ZSMWlTQlNVNnM1WnE4N2lRU1BjeUJ1bXVreEdkSWRfYXhzel9UV0VMT2d6ZkNmVFdLajctcjdZOXQwZVBSZTE2Mzk0SXBKMkYyV1htQklpa0REWVMtSnRtU19FVVJoMXdHTVpDYmdZWngyWjA4MkJr?oc=5",
+    "id": "574524c3debe",
+    "title": "CAK launches probe into Kenya’s mobile money and digital payments market - Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yY2paS3k5bkxQMU10dVZFdmZwaVFZZlRPWTZ4bGx4ankwQk1OenRlcGlOUy1oMVRsN2lR?oc=5",
     "source": "Fintech",
     "source_category": "industry_financial",
-    "published": "2026-12-29T18:48:01+00:00",
-    "summary": "Fintech Payment Entities Lead 2026 Financial Cyber Incidents Mexico Business News",
+    "published": "2026-12-30T10:00:11+00:00",
+    "summary": "CAK launches probe into Kenya’s mobile money and digital payments market Howl.Link",
     "image_url": null,
     "tags": [],
     "industries": [
@@ -244,17 +221,134 @@
     "relevance_score": 10
   },
   {
-    "id": "458d369ff609",
-    "title": "Iraq’s e-commerce market hits $4 billion as digital payments expand - IraqiNews",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPanhFVnRGUjQ1bklFRkhTLVpnSHJmZXJISmgwazlGdnZjSXpxbGV6clVkTkJmT1RJR0lhUXMtQTZ0a1RkYXp2NTZTM21Fb2Zaemc5dnIyQTk1dHVwYmt6X21HczdISGVid1hDeS1Faklfd21Dam5SVjlqa3FhUXZKVkZqR0RTbE13ejJkVnpPemRMZ0VKcm9kWnNlSzhrQQ?oc=5",
+    "id": "4c65d0ed9cd1",
+    "title": "Publicis investment vet John Muszynski finally goes on the record before stepping down",
+    "url": "https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "source": "Digiday",
+    "source_category": "marketing",
+    "published": "2026-12-28T05:01:00+00:00",
+    "summary": "The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.",
+    "image_url": "https://digiday.com/wp-content/uploads/sites/3/2026/11/02.jpg",
+    "tags": [
+      "Media Buying"
+    ],
+    "industries": [
+      "media",
+      "industrial",
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "0f834b900011",
+    "title": "AT&T Review: Reliable Service, No Frills",
+    "url": "https://www.wired.com/review/att-wireless/",
+    "source": "Wired",
+    "source_category": "ai",
+    "published": "2026-12-29T10:30:00+00:00",
+    "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+    "image_url": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
+    "tags": [
+      "Gear",
+      "Gear / Reviews",
+      "Gear / Products / Phones",
+      "Shopping",
+      "carriers"
+    ],
+    "industries": [
+      "telecom",
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "6756520c1c5b",
+    "title": "Why 2027 Will Expose the Importance of Payments’ Invisible Layers - PYMNTS.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUkwT0s4YWptQnBfMmsxbnNEZ281bF9UR3hZdmxFMUloQzlEaURlYjh2TFhSNG9Oenk3M29aYTNJM0FrX1RDVXo0eFlwaTI2U044TGx6SXY4eE1KN2tkdE90V3d5YWZocGNGcmk3SzJOLVBpMmxkTGtUX3pMV0kzWjM3cGNBUWl0Mkx2RTdsVGd3bnFoZ3JXYUd2dHpHdG5hYlBmTXBsSTAyb0F6XzZYb0JXMHpMRndTVEE?oc=5",
     "source": "Fintech",
     "source_category": "industry_financial",
-    "published": "2026-12-29T06:15:29+00:00",
-    "summary": "Iraq’s e-commerce market hits $4 billion as digital payments expand IraqiNews",
+    "published": "2026-12-29T21:54:48+00:00",
+    "summary": "Why 2027 Will Expose the Importance of Payments’ Invisible Layers PYMNTS.com",
     "image_url": null,
     "tags": [],
     "industries": [
-      "retail",
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "2114e032f541",
+    "title": "Fintech & Payments Today: One in eight UK adults would let AI agents invest for them - TechBullion",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkJ0N3NYamhOLV9fUG1QTkx5WnY4cWdJVXNreFNNQ3lJM3hWbzFQLWRXME9nVk05YmZQa1JRVndrTzM1aVRaTGFINjNkMHpiOGY4dXVWNl9tYlZ3OWxPbko1dlBDazZpWV9jUk9yQzJqb2NwU0EtWi1ieEVwcHRzR1JIS2RZSjVLNHZXNF9B?oc=5",
+    "source": "Fintech",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T08:30:00+00:00",
+    "summary": "Fintech & Payments Today: One in eight UK adults would let AI agents invest for them TechBullion",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "industrial",
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "c0118f08c121",
+    "title": "New Bank Lending to Eurozone Businesses Jumped in November - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHB6cW5XdTlrS0N4WFhJdFJpV0Vqc2NKU3hjSUZvbV9GWVZZUm4ycjRreWczN0d0NExlZG40cXc4SDRyaXJDcVVHQWp4YlhEci1tSXE5SThpOHd6TXRoREdUU2EzbWw2a0J2eEtqR19wOFhndXNfQkJfMTh2emFGWWZiblVyQmMyUE5DZ2xlOFNmOG9RZllVdDJaMmFoc253YndtSA?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T10:06:00+00:00",
+    "summary": "New Bank Lending to Eurozone Businesses Jumped in November WSJ",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "6146970730ac",
+    "title": "Du Pay partners with Rentify to power digital rental payments in UAE - Telecompaper",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUJ1WGNXMzBjekVQNGRPMFFGbEhaMk8zbDlZZE5UbW5Hd1FHV1NVb05QSWlRenJyY1ZfWlZwVzZFUjBQQTNuWjR4bFR3OXVyQzVYeVVsS2tfX0JJOThDdmNlc0d5ci1vN2dYWFdETVJIekxkMzZCMVBpUkVWcFJvRWVROHExME1mT1Vpemo4N1NOSFRsQ1g2SkdnNlE3ZzVuZGIzX3FPdTBtUlNWTFI3Yw?oc=5",
+    "source": "Fintech",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T10:32:15+00:00",
+    "summary": "Du Pay partners with Rentify to power digital rental payments in UAE Telecompaper",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "telecom",
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "9563c15f6ff7",
+    "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz?oc=5",
+    "source": "Fintech",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T10:49:29+00:00",
+    "summary": "Pakistan central bank says financial firms may suspend online services due to cyber risks Reuters",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "financial"
+    ],
+    "relevance_score": 10
+  },
+  {
+    "id": "f5c668e3407c",
+    "title": "Wall Street Has Just the Trades for America’s Tax-the-Rich Mood - Bloomberg Tax",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcm53TS1rQ3N5RUhnOTcwMnVXNVVqQlc2WGozbndkTHY1UGgwa3djSHpndUE4aW5CRzZiZFdkM0liakxwcEZWTFhKdHJMU0M4RUJvSFplbEdBVjJfaVJMVWoxMHlnNWtqaVZGbnBzRlFUZGFzZ2ZvcThHVXRsOVk4enpCeWdHNHRoUEdkV25qOVVGWEFGdl9WY3hDeGpKRjBmanZhQUdYbHVwNEtvNWdwZGxZMlBydw?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-30T11:00:00+00:00",
+    "summary": "Wall Street Has Just the Trades for America’s Tax-the-Rich Mood Bloomberg Tax",
+    "image_url": null,
+    "tags": [],
+    "industries": [
       "financial"
     ],
     "relevance_score": 10
@@ -272,54 +366,22 @@
     "industries": [
       "financial"
     ],
-    "relevance_score": 10
+    "relevance_score": 9
   },
   {
-    "id": "b472d1c8a1a0",
-    "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market - AP News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
-    "source": "Wall Street",
+    "id": "10b9e71b2272",
+    "title": "Fintech Payment Entities Lead 2026 Financial Cyber Incidents - Mexico Business News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZwS1R4cVNrOTN6c0xQa2tjSUNFcFJqRGVqRjVWM3pNdUtGVHBkMGhfR1ZSMWlTQlNVNnM1WnE4N2lRU1BjeUJ1bXVreEdkSWRfYXhzel9UV0VMT2d6ZkNmVFdLajctcjdZOXQwZVBSZTE2Mzk0SXBKMkYyV1htQklpa0REWVMtSnRtU19FVVJoMXdHTVpDYmdZWngyWjA4MkJr?oc=5",
+    "source": "Fintech",
     "source_category": "industry_financial",
-    "published": "2026-12-29T21:21:00+00:00",
-    "summary": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market AP News",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech",
-      "financial"
-    ],
-    "relevance_score": 10
-  },
-  {
-    "id": "1a06740937f2",
-    "title": "Bipartisan bill signed into law creates Greenwood District Black Wall Street monument - KOKH",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR3JIcmFuX3Y4eGhsRjlVMTY2NS1hb1k5SFpmaGxmSTg1ekdRcFRsNkFvcTNETnBIRDB1TzRjcEZtWU5BVFRwbEVIMThnb0RmYWVwNGRHbXhSNm95LWFGZUtGMnc4aU05V0dQZlZSRmx1MVFkTUw2ZDNDYjB5aWV6VW5ZQXd1U2xZVXVIVFdfZ2xmcWprR1NXX0NYTzNSb2JDZDV1N2FjMDNaQkkwZ3FrXzFaZUxhUQ?oc=5",
-    "source": "Wall Street",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T21:27:27+00:00",
-    "summary": "Bipartisan bill signed into law creates Greenwood District Black Wall Street monument KOKH",
+    "published": "2026-12-29T18:48:01+00:00",
+    "summary": "Fintech Payment Entities Lead 2026 Financial Cyber Incidents Mexico Business News",
     "image_url": null,
     "tags": [],
     "industries": [
       "financial"
     ],
-    "relevance_score": 10
-  },
-  {
-    "id": "a9608e71cfb1",
-    "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
-    "source": "Wall Street",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T21:59:00+00:00",
-    "summary": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds The Guardian",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial",
-      "financial"
-    ],
-    "relevance_score": 10
+    "relevance_score": 9
   },
   {
     "id": "836410cb55a7",
@@ -327,14 +389,30 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGtscjMwWDRQeVVkeFgwcmNXbnNYV0pkemhnM2tkVkFORm1VdFFCc3VUZmkzeHE5TklSMEtuWl8tQWJSeFJ5OTRYdmJvZm1UaXJOdVhBLUN2anhPbE9hb2VxSGVaZzVOdlNnV2YwRDFSMi1hSm5lODFBR2J4NkhVeUFnVHB1cFFBU090a1hMcC1wazRWbVdqU09pNDU?oc=5",
     "source": "Fintech",
     "source_category": "industry_financial",
-    "published": "2026-12-29T02:26:48+00:00",
+    "published": "2026-12-29T02:07:00+00:00",
     "summary": "3 Digital Payments Stocks in Focus as Stablecoin Rules Reach Mainstream Finance Yahoo Finance",
     "image_url": null,
     "tags": [],
     "industries": [
       "financial"
     ],
-    "relevance_score": 9
+    "relevance_score": 8
+  },
+  {
+    "id": "c5847ad284a9",
+    "title": "Trump likely violates Constitution by letting Wall Street pay for early Truth Social posts, judge says - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR3pCaVBtR1hWcE5NeFlIeWwxbTlkT0hCQ3Z1QmpHckI5S0JfWkdqNTBVZFpQRlFmRXAybzdCcmxwdVc2RHozSUx3dUFiQTVuMWNBQ2VoU2xodGFreGxLLUxqQ0kxQlBvU0QzVVJSaWFJUkpBWGc?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-29T23:03:00+00:00",
+    "summary": "Trump likely violates Constitution by letting Wall Street pay for early Truth Social posts, judge says CBS News",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "industrial",
+      "financial"
+    ],
+    "relevance_score": 8
   },
   {
     "id": "9cbf2c1bdeb0",
@@ -349,84 +427,7 @@
     "industries": [
       "financial"
     ],
-    "relevance_score": 9
-  },
-  {
-    "id": "7dd270605bfc",
-    "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off. - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXhhTE5ZcDdXZE9QQ1dodmlkdDVvbDdSNkVjb0kweTh4SmE3UHVucUluZm13VFNiazFmeE9TVWZpd1VUNEd3SXgzUDNEdTVadTB5WlZ4YVh1Tm1tdnhKTlVPN21qUkRpR0ViWl80N01OUmd2LVZWVi1MWlRKTENTZ3pCWXBRaDlRLWtuUFBLNF9DWkZOLWY1UGZ0VXBNY3k4bFhVRXEyYmxRQVlzXzl0ck10OXZwS0N5cUNSdlhUbVVuQQ?oc=5",
-    "source": "Wall Street",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T17:26:00+00:00",
-    "summary": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off. MarketWatch",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial",
-      "financial"
-    ],
-    "relevance_score": 9
-  },
-  {
-    "id": "a8bf157cd323",
-    "title": "RBI study flags gaps in digital payments, loan closure and credit reporting - bfsi.economictimes.indiatimes.com",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHpTeFVsb25obkx1S1VtZGR2RFJ5U1I4SGxCUkRoY1ExT05USmJSWmEtUWxZYUowVUt6NDBvSFFSR1RCSi1KZnpERUhVXzFSZEVPZ0ozTDM0Qkc2VV9DQ0h0VEZPaV9QZWZ3WXUxNU1fYVlzZkxWQXdKS2VTRUlJdVZWalN5VW1XOEVSZnhmWlVoMXJoVjdIN1RZMnNJUVE0YldoWFU2ZHl2a0xUQ1JNU2ljZTlmLTZXNVVBT1l6Q0dZTThnZm9vTUktSGlTQUFE0gHWAUFVX3lxTFBvZFd1UTVRby1CRjJQX2pwNzlvbGt4ZVFuNzIyaEo1OWMyQlFpUUFKakdOeC1SUURiYTNXWm1VcEFMU0dGRXk1bEc2VXRtR1NqR0UwOTdFR2o0WEJ6eWNFNDlTY1pqY0prV3VqV05LalhFVHU3TzZ6ZlQ2S25ZOGFkTDEycEQtUU5OZUJSR0E3cE9YcVpGV3hDUWdpM3BpdFZMcDd1YmNuMWczekkzNjZ6RFE2SVdPdEM2d25xWXRGVm1OTnhrMXRkUHdUMHRSbmJkQmFOWXc?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-28T02:39:23+00:00",
-    "summary": "RBI study flags gaps in digital payments, loan closure and credit reporting bfsi.economictimes.indiatimes.com",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "20f5deca495c",
-    "title": "Crypto payment ban: Azerbaijan joins Russia in restricting digital asset payments - AMBCrypto",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFJweXdHc3RleUFPRmhKWXdaNm9ETFNNam9fYkJkTVc5aXdKbG1pTUJJdU5jQzhtMHAtOWg5MWE3Zk5wcWJSWk9wdjBHY2FkYWhRWE0tNlg0b1QxOWN0TVpuWEo5eTVTSUdrYU5MSkxmZEdLTHlxUzdhM2NGOTBiSVVkQVVJS2RYQ0ZlWnpwWHVzMHBNeHRWS2hVMmwxdjIwcDFRTTF3?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T11:00:29+00:00",
-    "summary": "Crypto payment ban: Azerbaijan joins Russia in restricting digital asset payments AMBCrypto",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "fd5cf5eb1a97",
-    "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWXV0RGgzX2VJOE1JaDZkaXhMUGVKb3hDTjZMUWNyUmFQSDRWaHJTeHB0MlMyN3JlVnByQnpsQmFYLVhRRTY1REdJUVp0MGp1V0hkLUFuS3pCeG5jblBBSWJKZDg2bFg0VTZhZjRwN0xzdWpVcU0yanhERWNfdkJFdDh5ODBOb2FIMjFVakVJd1VwRDNUWlQzelNpUVk2M1pWNDlwZE1hRV9zaXJvZFBVREZkUy1Kd0xNd3Vfbmhla2NMSXgyMmFMUHJockpyczhjc3FCaHRaZU0tUXp4OWhxQjN3SHV4OEVjMWc?oc=5",
-    "source": "Wall Street",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T12:28:00+00:00",
-    "summary": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession? MarketWatch",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "9f43e16b2f1f",
-    "title": "Banks deepen digital payment links as Equity expands regional services - Capital FM Africa",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2tXZ2Q0SlFfTkE0Tm9GbjlwZHllZGl1d0lJLWVmSnhCbzgyTnVvM1VQUnBZZktyYU1XNUJnZ2dJRTk1ZTd3OHlsZlRyLXpZVXZJYWNxRlZlREVjbUg4bXNtOWwwd240OXpHVnNGMXZ0eTlRZG9yTGlZZ1ZnQzhsRkN5RE9hZ3ZvM2xhcHFtY3cwV0xpdGJIWFUtWnc?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T12:56:21+00:00",
-    "summary": "Banks deepen digital payment links as Equity expands regional services Capital FM Africa",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech",
-      "financial"
-    ],
-    "relevance_score": 8
+    "relevance_score": 7
   },
   {
     "id": "9cb329e93271",
@@ -439,22 +440,6 @@
     "image_url": null,
     "tags": [],
     "industries": [
-      "financial"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "b66fe523955a",
-    "title": "Boone County Collector’s Office resumes taking electronic payments after outage - ABC17NEWS",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjIwbUluTTdmREZ1c21TeFowWVN2MEpxQlZ2YnR2U2dBWUJyS2R4Y2phakF4YTB0eXEySllMSHktaFhIRlJhRmZrTEVSMVpRMERxOTVBTVJkeFVXNnQ3ZGRrQ1NMeVV3Wmoyc3N1YWRfdUo0OWR4MEpTN0RUU0R3aXpfci1lYU5pVXB3VVBESHBHVzAxcXMwMVMxdWF5UGFiQ2Zhek0wYll1cFo5dXQ2UmJlWERHdnpGeWl2VnptZmM?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-24T22:33:42+00:00",
-    "summary": "Boone County Collector’s Office resumes taking electronic payments after outage ABC17NEWS",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "industrial",
       "financial"
     ],
     "relevance_score": 7
@@ -473,23 +458,7 @@
       "tech",
       "financial"
     ],
-    "relevance_score": 7
-  },
-  {
-    "id": "5aaf684f2b58",
-    "title": "Digital Payments Are Changing the Way Americans Spend - Apple World Today",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlhRdkZGOXZrdXNXY082OUE5WlRZenVMZ3JXZ1pYcUJxZVRaV0dXYVRWdFhUdXZQU0F0aHFHZmF2cmdPX3Y0WWU2X1VHaHZwMkdlXzZNS09IU2dxM0t3NDRQX1EzQ2dsRlhITUw5TDc3SHg1YXpERWhhQzM1WWFXQ2RrUlZ6NFpSSlN5NTN6YzM?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-28T06:02:00+00:00",
-    "summary": "Digital Payments Are Changing the Way Americans Spend Apple World Today",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech",
-      "financial"
-    ],
-    "relevance_score": 7
+    "relevance_score": 6
   },
   {
     "id": "8148b2dd5d38",
@@ -504,22 +473,7 @@
     "industries": [
       "financial"
     ],
-    "relevance_score": 7
-  },
-  {
-    "id": "b62bc1f195b4",
-    "title": "AfriGO and UnionPay launch international debit card - Electronic Payments International",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb2ctNVMxVklxZ2EwUmctNk9sY1NXdW9oRUEyYUJsZElEUlNYR2I1bDFfU2RvNVRxQ3kyUWk5M055OFhvNnQ5eGZ6ODFOa0xFdDVNcjc5eTEzYWF6SXh4N0JMRUIyTUFubnc0aDQ1TzFjU2ozU1RQRE5Tenh6OUJpeU1DSThJSC0xZHM0N0I1dXdhaDZfTEExazJveEYtNVRJWTljZDJTeVg?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-28T08:58:15+00:00",
-    "summary": "AfriGO and UnionPay launch international debit card Electronic Payments International",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 7
+    "relevance_score": 6
   },
   {
     "id": "e41b228ea212",
@@ -534,23 +488,7 @@
     "industries": [
       "financial"
     ],
-    "relevance_score": 7
-  },
-  {
-    "id": "e6dc2f6cd187",
-    "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-    "source": "Wall Street",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T01:46:09+00:00",
-    "summary": "Wall Street ends lower as Cuba attack dampens risk appetite Reuters",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech",
-      "financial"
-    ],
-    "relevance_score": 7
+    "relevance_score": 6
   },
   {
     "id": "5e01aec1df0a",
@@ -560,52 +498,6 @@
     "source_category": "industry_financial",
     "published": "2026-12-29T08:07:52+00:00",
     "summary": "Travel companies must be fintech companies. But can payments keep up with AI? Web In Travel",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 7
-  },
-  {
-    "id": "4c2e82c71d7c",
-    "title": "Fintech & Payments Today: Malaysia and Cambodia cap instant payments - TechBullion",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTWRLVGEwN3FNbEVBb2F3d2xEblMxMnFMc2x6a0U3R1JPaUlFMkIxamFFcjJwSnN6dC1qNnc5bXdVd2JKakZCUWV6LWFqSVI3anpXaWExaU5IVi1FXzdrYWQzQlVhOVVYX2JHTG9GQzA2NjVvVllMSEtKU0xoMGE2bHZyWk9TZFB6NmFSbGlKbzg5N1hCMkwwU0hoVGJtQm56TDVPRThB?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-29T08:30:00+00:00",
-    "summary": "Fintech & Payments Today: Malaysia and Cambodia cap instant payments TechBullion",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 7
-  },
-  {
-    "id": "53b6021e9064",
-    "title": "Beyond Convenience: How Digital Innovation Is Shaping the Future of Insurance and Financial Services in Kenya - Citizen Digital",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRVc1a3BlUzBEVlBTWE5BakJCVFNsYzBmT3lJSmVtazNldExlNEhnUndyZ2pGdnFoTGtTajFNclNGU05mRlRjdHJ2aEVVelE1OFREVWV5c015Uk9ueE10aEthaURmejFoRFdiOWFFT0tiY0R5cjQ2SUJza2xHX1JhVEZTUnlUR1dkbTg2YlB5V2I5cWEzRnI2b3NsM2ZoM0FDeWo4SHJGM1gzTDNzWEQtYjZLa3FoMGlaTFhVU3VjS1JGLXZiZkJtaUNzVUdRS3NJV3ZkVFVfTlNaaUtrM3VNS0dR?oc=5",
-    "source": "Financial Marketing",
-    "source_category": "industry_financial",
-    "published": "2026-12-28T06:40:25+00:00",
-    "summary": "Beyond Convenience: How Digital Innovation Is Shaping the Future of Insurance and Financial Services in Kenya Citizen Digital",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "tech",
-      "financial"
-    ],
-    "relevance_score": 6
-  },
-  {
-    "id": "659c4c65f810",
-    "title": "South Korea unveils quantum encryption overhaul for banking and crypto - Electronic Payments International",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTlJUUXJVcVBGZ0VZRkhrWEVxenJ1RGJzbUlDb0gyYWZnTHpkS18wb3g4M0QxOTNKQ2RfX1dsdE5wTGN5Sl9FR1RlNHdIMHNpQWFoNGlheUVNMTdnM2NhWkE3STdhaXo2aUxISGhIWEVHQzBNNkc0cVplRWtTZC1GQWd6Q1hDOWU2TTNkRDBxRDNEbGUzWUJqbXNYTHg5M1ZSNmY1NDNjV25rN1QwWlVYQl9DcWVkZ2JwbFFFcHQ1WEJvUQ?oc=5",
-    "source": "Fintech",
-    "source_category": "industry_financial",
-    "published": "2026-12-28T10:50:15+00:00",
-    "summary": "South Korea unveils quantum encryption overhaul for banking and crypto Electronic Payments International",
     "image_url": null,
     "tags": [],
     "industries": [
@@ -644,21 +536,6 @@
     "relevance_score": 5
   },
   {
-    "id": "de38a27585e5",
-    "title": "Federal report flags Bank of America, Wells Fargo over religious debanking - The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVBXdGdhTTFDQURNT3pLVTVqX2lxT2M1Wkd0TWllcVdKbjN3YXg3a0UydXFRN0prZkRMWDFoNWppZUdhM2ljbTZWcXJ3eGxKdm42TW1wcHB3M1ZEeG43WUt2eEhwZkJ0alpqYjRTS2s4Slh5MktCNGZWc3BvSnV5eXc4MlZzUUtWZTJjMHgtNTk2dnN6QmxEajlBbTZRSzFXSlJzRWlB?oc=5",
-    "source": "Banking",
-    "source_category": "industry_financial",
-    "published": "2026-12-24T12:34:00+00:00",
-    "summary": "Federal report flags Bank of America, Wells Fargo over religious debanking The Business Journals",
-    "image_url": null,
-    "tags": [],
-    "industries": [
-      "financial"
-    ],
-    "relevance_score": 5
-  },
-  {
     "id": "2620f51f9d93",
     "title": "Wells Fargo (WFC) Expands Its Loan Book. What Happens if Credit Losses Rise? - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdTV0SU9talJtdGtiR0lJUlE0N3E4dmJmMF9iczNSb2IyNEdudlFvb05DREZpMW9VT2RHNjBUT3hLdjlURTBCeTdaYzM2UWNEbG5PMEFSckJpSlBVQmRneFI5MENIXzVUeEFlbThad2JwVWFZeC1LYUdoTTlDamVPS2J1ZU9TSXE0U3pYaERIRkZaUUQ0NFlQOA?oc=5",
@@ -685,6 +562,53 @@
     "image_url": null,
     "tags": [],
     "industries": [
+      "financial"
+    ],
+    "relevance_score": 5
+  },
+  {
+    "id": "53b6021e9064",
+    "title": "Beyond Convenience: How Digital Innovation Is Shaping the Future of Insurance and Financial Services in Kenya - Citizen Digital",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRVc1a3BlUzBEVlBTWE5BakJCVFNsYzBmT3lJSmVtazNldExlNEhnUndyZ2pGdnFoTGtTajFNclNGU05mRlRjdHJ2aEVVelE1OFREVWV5c015Uk9ueE10aEthaURmejFoRFdiOWFFT0tiY0R5cjQ2SUJza2xHX1JhVEZTUnlUR1dkbTg2YlB5V2I5cWEzRnI2b3NsM2ZoM0FDeWo4SHJGM1gzTDNzWEQtYjZLa3FoMGlaTFhVU3VjS1JGLXZiZkJtaUNzVUdRS3NJV3ZkVFVfTlNaaUtrM3VNS0dR?oc=5",
+    "source": "Financial Marketing",
+    "source_category": "industry_financial",
+    "published": "2026-12-28T06:40:25+00:00",
+    "summary": "Beyond Convenience: How Digital Innovation Is Shaping the Future of Insurance and Financial Services in Kenya Citizen Digital",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "tech",
+      "financial"
+    ],
+    "relevance_score": 5
+  },
+  {
+    "id": "659c4c65f810",
+    "title": "South Korea unveils quantum encryption overhaul for banking and crypto - Electronic Payments International",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTlJUUXJVcVBGZ0VZRkhrWEVxenJ1RGJzbUlDb0gyYWZnTHpkS18wb3g4M0QxOTNKQ2RfX1dsdE5wTGN5Sl9FR1RlNHdIMHNpQWFoNGlheUVNMTdnM2NhWkE3STdhaXo2aUxISGhIWEVHQzBNNkc0cVplRWtTZC1GQWd6Q1hDOWU2TTNkRDBxRDNEbGUzWUJqbXNYTHg5M1ZSNmY1NDNjV25rN1QwWlVYQl9DcWVkZ2JwbFFFcHQ1WEJvUQ?oc=5",
+    "source": "Fintech",
+    "source_category": "industry_financial",
+    "published": "2026-12-28T10:50:15+00:00",
+    "summary": "South Korea unveils quantum encryption overhaul for banking and crypto Electronic Payments International",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "financial"
+    ],
+    "relevance_score": 5
+  },
+  {
+    "id": "e6dc2f6cd187",
+    "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+    "source": "Wall Street",
+    "source_category": "industry_financial",
+    "published": "2026-12-28T10:53:00+00:00",
+    "summary": "Wall Street ends lower as Cuba attack dampens risk appetite Reuters",
+    "image_url": null,
+    "tags": [],
+    "industries": [
+      "tech",
       "financial"
     ],
     "relevance_score": 5
