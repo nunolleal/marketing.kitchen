@@ -27,7 +27,7 @@
     "industries": [
       "industrial"
     ],
-    "relevance_score": 29,
+    "relevance_score": 26,
     "also_covered_by": [
       "Biotech"
     ]
@@ -41,36 +41,6 @@
     "published": "2026-12-29T14:00:00+00:00",
     "summary": "A design that is accessible on launch day can stop being accessible by the next release: a new custom component does not follow the conventions, a seasonal update changes behavior, or an AI…",
     "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/AdobeStock_432173677.jpg?w=7110",
-    "tags": [],
-    "industries": [
-      "industrial"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "842e23258e85",
-    "title": "Feeling Tool Sprawl in Your Growing Business? Try These",
-    "url": "https://www.salesforce.com/blog/small-business/tool-sprawl/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-30T14:00:00+00:00",
-    "summary": "Too many apps, too little time — here are five ways to overcome tool sprawl before it costs you.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_79ec35.png",
-    "tags": [],
-    "industries": [
-      "tech"
-    ],
-    "relevance_score": 8
-  },
-  {
-    "id": "ebaa02f84c3d",
-    "title": "Making the Mission Possible: Modernizing Government without Starting Over",
-    "url": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/",
-    "source": "Salesforce Blog",
-    "source_category": "salesforce",
-    "published": "2026-12-30T15:05:30+00:00",
-    "summary": "Behind every backlog is a person waiting for an answer. Here's how agencies are putting trusted AI to work where it matters most.",
-    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Making-the-Mission-Possible-Closing-the-Government-Service-Gap-Photo.webp",
     "tags": [],
     "industries": [
       "industrial"
@@ -104,6 +74,36 @@
     "tags": [],
     "industries": [
       "tech",
+      "industrial"
+    ],
+    "relevance_score": 7
+  },
+  {
+    "id": "842e23258e85",
+    "title": "Feeling Tool Sprawl in Your Growing Business? Try These",
+    "url": "https://www.salesforce.com/blog/small-business/tool-sprawl/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-30T14:00:00+00:00",
+    "summary": "Too many apps, too little time — here are five ways to overcome tool sprawl before it costs you.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/image_79ec35.png",
+    "tags": [],
+    "industries": [
+      "tech"
+    ],
+    "relevance_score": 7
+  },
+  {
+    "id": "ebaa02f84c3d",
+    "title": "Making the Mission Possible: Modernizing Government without Starting Over",
+    "url": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/",
+    "source": "Salesforce Blog",
+    "source_category": "salesforce",
+    "published": "2026-12-30T15:05:30+00:00",
+    "summary": "Behind every backlog is a person waiting for an answer. Here's how agencies are putting trusted AI to work where it matters most.",
+    "image_url": "https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/Making-the-Mission-Possible-Closing-the-Government-Service-Gap-Photo.webp",
+    "tags": [],
+    "industries": [
       "industrial"
     ],
     "relevance_score": 7
